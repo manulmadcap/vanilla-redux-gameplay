@@ -8,7 +8,7 @@ Wabbajack modlist installer by *ManulMadcap*
 <table stlyle="border: none;">
 <tr>
 <td><img src="https://github.com/manulmadcap/vanilla-redux-gameplay/blob/main/docs/images/icon-wabbajack.png" width="64px" /></td>
-<td><a href="https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_20121794-a647-4d55-badc-a6cc319bf892">Download on Wabbajack</a></td>
+<td><a href="https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_6c5bd2ef-6eb2-46cb-ba78-7cb78356b804">Download on Wabbajack</a></td>
 <td><img src="https://github.com/manulmadcap/vanilla-redux-gameplay/blob/main/docs/images/icon-discord.png" width="72px" /></td>
 <td><a href="https://discord.gg/D9EbH5rnY">Join us on Discord</a></td>
 </tr>
@@ -24,30 +24,30 @@ Wabbajack modlist installer by *ManulMadcap*
 
 <!-- omit from toc -->
 
-## Contents
+## Table of Contents
+
 - [Preamble](#preamble)
 - [System Requirements](#system-requirements)
 - [Installation](#installation)
   - [Pre-Installation](#pre-installation)
   - [Wabbajack Installation](#wabbajack-installation)
     - [Installing Wabbajack](#installing-wabbajack)
-    - [Downloading and Installing Vanilla Redux Gameplay](#downloading-and-installing-vanilla-redux-gameplay)
-      - [Problems with installation](#problems-with-installation)
+    - [Downloading and Installing Vanilla Redux](#downloading-and-installing-vanilla-redux)
+      - [Problems with Installation](#problems-with-installation)
   - [Post-Installation](#post-installation)
     - [BethINI Pie](#bethini-pie)
-    - [Setting Up Shortcuts](#setting-up-shortcuts)
 - [Playing the Modlist](#playing-the-modlist)
   - [Modlist Usage](#modlist-usage)
-  - [Modlist Gameplay Quick Start Guide](#modlist-gameplay-quick-start-guide)
-  - [Modlist Features](#modlist-features)
-- [Updating the modlist](#updating-the-modlist)
+  - [Modlist Gameplay Changes Quick Start Guide](#modlist-gameplay-changes-quick-start-guide)
+  - [Notable Mods](#notable-mods)
+- [Updating the Modlist](#updating-the-modlist)
 - [Uninstalling the Modlist](#uninstalling-the-modlist)
 - [Support](#support)
-- [Author Information and Credits](#author-information-credits-and-licensing)
+- [Author Information, Credits, and Licensing](#author-information-credits-and-licensing)
 
 ## Preamble
 
-The **Gameplay** version of the **Vanilla Redux** modlist includes a variety of mods that improve upon the vanilla Skyrim gameplay while staying true to its roots and vision. This modlist contains all of the fixes from [Vanilla Redux - Base](https://github.com/manulmadcap/vanilla-redux-base) modlist and also contains a minimal amount of visual enhancement mods.
+The **Vanilla Redux - Gameplay** modlist includes a variety of mods that improve upon the vanilla Skyrim gameplay while staying true to its roots and vision.
 
 A full list of mods included in the modlist can be found [here](https://loadorderlibrary.com/lists/vanilla-redux-gameplay).
 
@@ -58,11 +58,11 @@ A full list of mods included in the modlist can be found [here](https://loadorde
 | | Requirements | Info |
 | :---: | :---: | :---: |
 | **Game** | GOG Skyrim Special Edition | Steam version is **not supported** |
-| **Operating System** | Windows 10/11 (64bit) | Windows 11 is currently **untested** |
-| **CPU** | 4 Core/ 4 Threads | Intel i5-7500 or newer or AMD equivalent. ARM & 32bit not supported. |
+| **Operating System** | Windows 10/11 (64bit) | Linux is **not** compatible |
+| **CPU** | 4 Core/ 4 Threads | Intel i5-7500 or newer or AMD equivalent. ARM & 32bit **not** supported. |
 | **RAM** | 16 GB | 32 GB preferrable |
 | **GPU** | 4 GB Vram | Nvidia 970 or AMD R9 390 or newer |
-| **Space** | 140 GB | Solid-state drive (SSD) required for 90 GB of the 140 GB total size. |
+| **Space** | 150 GB | Solid-state drive (SSD) required for 90 GB of the 150 GB total size. |
 
 ## Installation
 
@@ -103,10 +103,10 @@ Prior to installing the **Vanilla Redux** modlist, please complete the following
 
 #### Downloading and Installing Vanilla Redux
 
-Downloading and installing the **Vanilla Redux** can take a while depending on your internet connection and depending on whether you have [Nexus Mods Premium](https://www.nexusmods.com/premium). To install the **Vanilla Redux**, complete the following steps:
+Downloading and installing the **Vanilla Redux** modlist can take a while depending on your internet connection and depending on whether you have [Nexus Mods Premium](https://www.nexusmods.com/premium). To install the **Vanilla Redux** modlist, complete the following steps:
 
 1. Close Wabbajack if it's open.
-1. Download the **Vanilla Redux** `.wabbajack` file from the [Wabbajack CDN](https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_20121794-a647-4d55-badc-a6cc319bf892).
+1. Download the **Vanilla Redux** `.wabbajack` file from the [Wabbajack CDN](https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_6c5bd2ef-6eb2-46cb-ba78-7cb78356b804).
 1. Open the `Vanilla Redux - Gameplay.wabbajack` file with Wabbajack.
 1. For `Installation Location`, choose a location close to the root of the drive, not in a protected folder/location, and on the same solid-state drive as the install of the GOG version of Skyrim (For example, `C:\wabbajack\vanilla-redux-gameplay`).
 1. For `Downloads Location`, it's generally recommended to let Wabbajack automatically set this (Wabbajack sets it to same path as `Installation Location` except with `\downloads` added to it). However, this can be set to any other location or drive in order to save solid-state drive space.
@@ -114,8 +114,13 @@ Downloading and installing the **Vanilla Redux** can take a while depending on y
 1. Once the install completes, click on `Create Desktop Shortcut` and then close Wabbajack.
 1. Double click the desktop shortcut that was created to open Mod Organizer 2, which is used to run the game.
 1. In the top right corner, click the `Shortcut` dropdown menu, and choose `Desktop`.
+1. In the top left, select a profile from the `Profile` dropdown.
+    * The `vanilla-redux` profile does not include any lighting, shader, or weather mods. Choose this if you have a weak graphics card.
+    * The `vanilla-redux-community-shaders` profile includes mods that add modern lighting, shaders, and weathers to the game. Choose this option if you have a Nvidia RTX 30-series or AMD Radeon RX 6000-series graphics card or newer.
+1. Close the Mod Organizer 2 program.
 1. Close Mod Organizer 2.
 
+<a id="problems-with-installation"></a>
 <details><summary>Problems with Installation</summary>
 <p>
 
@@ -155,29 +160,31 @@ The Wabbajack log files can be found in the version folder that gets automatical
 > [!NOTE]
 > If you find that the game isn't able to run smoothly with your hardware, under the `Presets` section of the `Basic` tab, try selecting one of the lower `Bethini Presets` such as `Low` or `Medium`.
 
-#### Setting Up Shortcuts
-
-1. Open the installation folder and run the program `ModOrganizer.exe`.
-1. In the top right corner, make sure the large dropdown box is set to `Skyrim Special Edition`.
-1. In the top right corner, click the `Shortcut` dropdown menu, and choose `Desktop`.
-1. Close `Mod Organizer 2`.
-
 ## Playing the Modlist
 
 ### Modlist Usage
 
-* To play the game, run the `Skryim Anniversary Edition` desktop shortcut that was created.
-* Save files are stored in `<installation location>\profiles\default\saves\`.
-* The `Skyrim.ini` and `SkyrimPrefs.ini` files are stored in `<installation location>\profiles\default\`. Run the `BethINI` application via `Mod Organizer 2` to configure these files.
-* Screenshots are taken using the Print Screen `PrtScn` keyboard key and are saved to `<installation location>\game-root\`.
+* To play the game, run the `Skryim - Vanilla Redux` desktop shortcut that was created or using Mod Organizer 2.
+  * The modlist will not function correctly if the game is launched using the normal Skyrim shortcut or launcher.
+* Save files are stored in `<installation location>\profiles\<profile-name>\saves\`.
+* When in game, press the `X` key to toggle the compass.
+* When in game, in the controls settings, make sure that `Sprint` is set to `LSHIFT`.
+* When in game, press `F5` to perform a normal save (This is no longer a quick save).
+* When in game, do not enable any of the auto save settings in the normal Skyrim `Settings > Gameplay` menu.
+  * Press `F1` to display the SKSE Menu and expand the `Auto Saver` section to change auto save settings.
+* Large number of saves will slow down how fast the game can save, potentially taking a couple seconds to save instead of a quarter second.
+  * For the fastest save times, keep only a maximum of 15 saves at a time.
+* The modlist is safe for work (SFW). No nudity or sexual content.
+* Screenshots are taken using the print screen `PrtScn` keyboard key and are saved to `<installation location>\overwrite\`.
 
-### Modlist Gameplay Quick Start Guide
+### Modlist Gameplay Changes Quick Start Guide
 
 * New games start off in the character creation menu.
   * Make sure to pick a race, a class, and a trait to better personalize your character. Other options are purely cosmetic.
 * After the character creation menu, you'll begin the game in a cell.
   * Wait 30 seconds for the mods to finish initializing
   * Interact with the statue of Mara at the far end of the cell to begin the game in whichever scenario you desire.
+* The compass can be toggled using the `X` key.
 * Combat is more technical and impactful.
   * Stamina matters.
     * Stamina does not regenerate while attacking, blocking, or performing other actions.
@@ -214,37 +221,24 @@ The Wabbajack log files can be found in the version folder that gets automatical
   * Resting at campfires instead of cooking at them.
   * Directly opening the inventory of a follower or horse.
   * Picking up an animal's corpse while hunting in order to bring it back to town.
-
-### Modlist Features
-
-**Base Modlist Features:**
-
-* A full list of mods included in the modlist can be found [here](https://loadorderlibrary.com/lists/vanilla-redux-gameplay).
-* Safe for work (SFW). No nudity or sexual content.
-* Better third person item selection.
-* Improved movement, such as jumping while sprinting.
-* Improved character creation.
-* Choice to start new games as usual or in other scenarios.
-* Proper `Alt + Tab`'ing.
-* Improved auto saving.
-  * Traditional Skyrim auto saves and quicksaves have been replaced with normal "hard" saves (Still triggered automatically by the game). This was done due to the fact that traditional auto saves and quicksaves are notoriously unreliable and have the potential to corrupt save games.
+* Auto saves have been overhauled.
+  * Traditional Skyrim auto saves and quicksaves have been replaced with normal "hard" saves (Still triggered automatically by the game).
+    This was done due to the fact that traditional auto saves and quicksaves are notoriously unreliable and have the potential to corrupt save games.
+  * The `F5` key now performs a normal "hard" save instead of an auto save.
   * Skyrim now performs a "hard" save automatically in the following conditions:
-    * Every 10 minutes.
+    * Every 5 minutes.
     * After combat.
     * On wait.
     * On sleep.
     * On discovering a location.
     * And only if another auto save has not occurred in the past 3 minutes.
-* Numerous mods that improve stability and game reliability.
-  * Examples include [SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230), [Unofficial Skyrim Special Edition Patch](https://www.nexusmods.com/skyrimspecialedition/mods/266), [Recursion Monitor](https://www.nexusmods.com/skyrimspecialedition/mods/76867), and [GOG Memory (VRAM) Leak Fix](https://www.nexusmods.com/skyrimspecialedition/mods/169302).
-* Numerous fixes in things like settings, scripts, quests, and meshes.
-* The [Skyrim Script Extender (SKSE)](https://www.nexusmods.com/skyrimspecialedition/mods/30379) is installed, along with many other mod frameworks to support usual modding activities.
-* Vanilla Skyrim `.esm` plugins have been cleaned.
-* All plugin conflicts have been resolved or had their intentional conflicts properly "hidden" via `.modgroup` files in acccordance with [The Method](https://tes5edit.github.io/docs/6-themethod.html).
+  * When in game, do not enable any of the auto save settings in the normal Skyrim `Settings > Gameplay` menu.
+    Press `F1` to display the SKSE Menu and expand the `Auto Saver` section to change auto save settings.
 
-**Gameplay Modlist Features:**
+### Notable Mods
 
 * A full list of mods included in the modlist can be found [here](https://loadorderlibrary.com/lists/vanilla-redux-gameplay).
+* Safe for work (SFW). No nudity or sexual content.
 * Overhauls to the following gameplay aspects:
   * Shouts:
     * [Stormcrown](https://www.nexusmods.com/skyrimspecialedition/mods/90659)
@@ -252,7 +246,7 @@ The Wabbajack log files can be found in the version folder that gets automatical
     * [Blade and Blunt](https://www.nexusmods.com/skyrimspecialedition/mods/34549)
     * [Parry](https://www.nexusmods.com/skyrimspecialedition/mods/133437)
     * [Unarmed combat](https://www.nexusmods.com/skyrimspecialedition/mods/131607)
-    * New weapons and armor.
+    * Tons of new weapons and armor.
     * New enchantments:
       * [Summermyst](https://www.nexusmods.com/skyrimspecialedition/mods/6285)
     * New spells.
@@ -262,7 +256,9 @@ The Wabbajack log files can be found in the version folder that gets automatical
   * Sneak:
     * [Stealth Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/195418)
     * [Standing Stealth](https://www.nexusmods.com/skyrimspecialedition/mods/193088)
+    * [Realistic AI Detection](https://www.nexusmods.com/skyrimspecialedition/mods/2345)
     * [Better Stealth AI for Followers](https://www.nexusmods.com/skyrimspecialedition/mods/17600)
+    * [Hide in Bushes](https://www.nexusmods.com/skyrimspecialedition/mods/170114)
   * Races:
     * [Aetherius](https://www.nexusmods.com/skyrimspecialedition/mods/26686)
   * Classes:
@@ -283,17 +279,30 @@ The Wabbajack log files can be found in the version folder that gets automatical
     * [True Directional Movement](https://www.nexusmods.com/skyrimspecialedition/mods/51614)
     * [Better Jumping SE](https://www.nexusmods.com/skyrimspecialedition/mods/18967)
     * [Jumping Attack](https://www.nexusmods.com/skyrimspecialedition/mods/68043)
+    * [Creature Motion](https://www.nexusmods.com/skyrimspecialedition/mods/200397)
+  * Quests:
+    * [Beyond Skyrim - Bruma (2.0 update)](https://www.nexusmods.com/skyrimspecialedition/mods/10917)
+    * [Missives](https://www.nexusmods.com/skyrimspecialedition/mods/17576)
+    * [Radiant Quest Point System](https://www.nexusmods.com/skyrimspecialedition/mods/67956)
+    * [Even Better Quest Objectives](https://www.nexusmods.com/skyrimspecialedition/mods/159)
 * Dynamic Activation Key:
   * [Dynamic Activation Key](https://www.nexusmods.com/skyrimspecialedition/mods/96273)
   * [Dynamic Activation Key - Addons Collection](https://www.nexusmods.com/skyrimspecialedition/mods/96430)
-* [Beyond Skyrim - Bruma (2.0 update)](https://www.nexusmods.com/skyrimspecialedition/mods/10917)
-* [Missives](https://www.nexusmods.com/skyrimspecialedition/mods/17576)
-* [Radiant Quest Point System](https://www.nexusmods.com/skyrimspecialedition/mods/67956)
-* [Even Better Quest Objectives](https://www.nexusmods.com/skyrimspecialedition/mods/159)
+* Lighting mods included in the `vanilla-redux-community-shaders` Mod Organizer 2 profile:
+  * [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)
+  * [Light Placer](https://www.nexusmods.com/skyrimspecialedition/mods/127557)
+  * [CS Light](https://www.nexusmods.com/skyrimspecialedition/mods/138443)
+  * [True Light](https://www.nexusmods.com/skyrimspecialedition/mods/135488)
+  * [Window Shadows Ultimate](https://www.nexusmods.com/skyrimspecialedition/mods/150494)
+  * [Helios](https://www.nexusmods.com/skyrimspecialedition/mods/181533)
+  * [NAT.CS III](https://www.nexusmods.com/skyrimspecialedition/mods/139567)
+* Dozens of mods for bug fixes, improvements to game stability, and other small quality of life tweaks.
+* Vanilla Skyrim `.esm` plugins have been cleaned.
+* All plugin conflicts have been resolved or had their intentional conflicts properly "hidden" via `.modgroup` files in acccordance with [The Method](https://tes5edit.github.io/docs/6-themethod.html).
 
 ## Updating the Modlist
 
-Before updating, please check the changelog and back up your saves. Save files are stored in `<installation location>\profiles\default\saves\`.
+Before updating, please check the changelog and back up your saves. Save files are stored in `<installation location>\profiles\<profile-name>\saves\`.
 
 Updating the modlist uses the same process as installing the modlist. Make sure the `Installation Location` and `Downloads Location` paths are the same as your initial install.
 
@@ -305,15 +314,15 @@ Updating the modlist uses the same process as installing the modlist. Make sure 
 Delete the install location folder and any desktop shortcuts that were created.
 
 >[!CAUTION]
-> Saves are stored in `<installation location>\profiles\default\saves\`, so deleting the install location folder will also delete your saves.
+> Saves are stored in `<installation location>\profiles\<profile-name>\saves\`, so deleting the install location folder will also delete your saves.
 
 ## Support
 
-Only the latest version of the modlist is supported. No exceptions.
+Only the latest version of the modlist is officially supported. No exceptions.
 
 If you encounter bugs with the modlist, open a new issue [here](https://github.com/manulmadcap/vanilla-redux-gameplay/issues). Please check for existing issues first.
 
-No support is provided for users who added, modified, or removed mods. Support is only provided for the latest version of the modlist without any modifications made to it.
+No support is officially provided for users who added, modified, or removed mods. Official support is only provided for the latest version of the modlist without any modifications made to it.
 
 ## Author Information, Credits, and Licensing
 
@@ -323,7 +332,7 @@ No support is provided for users who added, modified, or removed mods. Support i
 
 <!--
 modlist_metadata:
-  version: "1.0.2"
+  version: "1.1.0"
   name: "vanilla-redux-gameplay"
   pretty_name: "Vanilla Redux - Gameplay"
   author: "ManulMadcap"
@@ -334,5 +343,5 @@ modlist_metadata:
   machine_url: "VanillaRedux/VanillaReduxGameplay"
   image: "https://raw.githubusercontent.com/manulmadcap/vanilla-redux-gameplay/refs/heads/main/docs/images/vanilla-redux-gameplay-thumbnail.jpg"
   load_order_library: "https://loadorderlibrary.com/lists/vanilla-redux-gameplay"
-  wabbajack_cdn: "https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_20121794-a647-4d55-badc-a6cc319bf892"
+  wabbajack_cdn: "https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_6c5bd2ef-6eb2-46cb-ba78-7cb78356b804"
 -->
