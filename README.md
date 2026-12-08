@@ -60,7 +60,7 @@ A full list of mods included in the modlist can be found [here](https://loadorde
 | **Game** | GOG Skyrim Special Edition | Steam version is **not supported** |
 | **Operating System** | Windows 10/11 (64bit) | Linux is **not** compatible |
 | **CPU** | 4 Core/ 4 Threads | Intel i5-7500 or newer or AMD equivalent. ARM & 32bit **not** supported. |
-| **RAM** | 16 GB | 32 GB preferrable |
+| **RAM** | 16 GB | 32 GB preferred |
 | **GPU** | 4 GB Vram | Nvidia 970 or AMD R9 390 or newer |
 | **Space** | 150 GB | Solid-state drive (SSD) required for 90 GB of the 150 GB total size. |
 

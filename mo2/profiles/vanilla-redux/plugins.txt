@@ -354,7 +354,6 @@
 *Wispmother And Albino Spider Respawn Fix SE.esp
 *Arachnomancy.esp - Wispmother And Albino Spider Respawn Fix Patch.esp
 *True Hunter.esp
-*Realistic AI Detection 3 - Lite.esp
 *Simple Hunting Overhaul.esp
 *Take a Nap.esp
 *UsableCampfires.esp
@@ -667,6 +666,7 @@
 *Balanced More Valuable Pelts.esp
 *Balanced More Valuable Pelts - Bruma.esp
 *RangedBlockRecoilFix.esp
+*Realistic AI Detection 3 - Medium Interior, Medium Exterior.esp
 *Aetherius.esp
 *AetheriusNPCSpellAbsorb.esp
 *ApprenticeAetherius.esp
