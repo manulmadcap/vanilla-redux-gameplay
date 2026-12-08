@@ -240,6 +240,7 @@
 +[skse] - Hide in Bushes
 +[skse] - Object Impact Framework (OIF) - Unofficial Update
 +[skse] - Object Impact Framework (OIF)
++[custom] - Ice is Slick - Settings
 +[skse] - Ice is Slick
 +[skse] - No Lockpick Activate (SKSE) - Updated
 +[skse] - Sweeping Organizes Stuff - Use Broom to Clean Mess
