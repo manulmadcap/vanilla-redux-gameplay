@@ -15,10 +15,11 @@
 *JKs The Drunken Huntsman.esp
 *TrueHUD.esl
 *LexiconSKSE.esl
+*Dismembering Framework.esm
 *DynDOLOD.esm
+*SkyUI_SE.esp
 *Hearthfires Houses Building Fix.esp
 *Circlets and Masks with all Robes and Hoods.esp
-*SkyUI_SE.esp
 *I4IconAddon.esp
 *SMIM-SE-Merged-All.esp
 *SurvivalModeImproved.esp
@@ -59,7 +60,6 @@
 *JK's Windhelm's Outskirts.esp
 *JK's Riften Outskirts.esp
 *JK's Tel Mithryn.esp
-*Stormcrown.esp
 *JK's Arnleif and Sons Trading Company.esp
 *JK's Jorrvaskr.esp
 *JK's Mistveil Keep.esp
@@ -75,27 +75,29 @@
 *JKs Tel Mithryn - Better Tel Mithryn patch.esp
 *JK's Silver-Blood Inn.esp
 *JK's Elgrims Elixirs.esp
+*JK's Bee and Barb.esp
+*JK's The Bannered Mare.esp
+*Hothtrooper44_ArmorCompilation.esp
+*SkyrimRevoiced Skypatcher.esp
+*Guard Dialogue Overhaul.esp
+*CivilWarQuestlineFixedAF.esp
+*Stormcrown.esp
 *JKs Sky Haven Temple - JKs Skyrim Patch.esp
 *Reinforced Civil War Camps.esp
 *MysticismMagic.esp - USSEP Patch.esp
-*JK's Bee and Barb.esp
+*BladeAndBlunt.esp
+*Immersive Weapons.esp
+*PrvtI_HeavyArmory.esp
 *JK's New Gnisis Cornerclub.esp
 *JK's The Pawned Prawn.esp
 *JK's Radiant Raiment.esp
 *JK's Riverwood Trader.esp
 *Cultured Orc Furniture.esp
 *Riften Docks Overhaul.esp
-*JK's The Bannered Mare.esp
 *Cloaks.esp
-*Hothtrooper44_ArmorCompilation.esp
-*SkyrimRevoiced Skypatcher.esp
-*Guard Dialogue Overhaul.esp
-*BladeAndBlunt.esp
-*Immersive Weapons.esp
 *Unique Uniques.esp
 *Unique Uniques.esp - USSEP Patch.esp
 *Unique Uniques.esp - Immersive Weapons Patch.esp
-*PrvtI_HeavyArmory.esp
 *ZIA_Complete Pack.esp
 *BetterQuestObjectives.esp
 *ArteFake.esp
@@ -127,6 +129,7 @@
 *JKs Skyrim - CC Fishing patch.esp
 *Missives.esp
 *Missives - Boards Redone.esp
+*ars metallica.esp
 *Orc Strongholds - AIO - USSEP Patch.esp
 *JKs Solitude Outskirts - Verdant patch.esp
 *PaarthurnaxQuestExpansion.esp
@@ -184,6 +187,7 @@
 *RTDocks - SMIM.esp
 *JKs Whiterun Outskirts - CC Fishing patch.esp
 *BlendedRoadsFixes.esp
+*BlackreachCeilingRemover.esp
 *JKs Sinderions Field Laboratory - CC - Fishing patch.esp
 *ChillwindDephts.esp
 *FSLE - More Locations.esp
@@ -249,6 +253,7 @@
 *CC Fishing No Free Scaled Armor.esp
 *Improved Traps - Dangerous.esp
 *NPCs Ain't Hachikos.esp
+*CivilWarQuestlineFixedAF - JK's Castle Dour Patch.esp
 *JKs Castle Dour - SPO Patch.esp
 *JKs Castle Dour - Cloaks of Skyrim patch.esp
 *Stormcloaks Fight With Thalmor and Penitus Oculatus.esp
@@ -276,7 +281,6 @@
 *SeranaHoodFixWithAnim.esp
 *Gildergreen Fix.esp - USSEP Patch.esp
 *SeranaHoodFixEclipse.esp
-*ars metallica.esp
 *Fully Harvest Hanging Carcasses.esp
 *Fully Harvest Hanging Carcasses - CC Fishing Patch.esp
 *DriftMaterialFixes.esp
@@ -447,6 +451,7 @@
 *3D Shack Kit Walls - Base Object Swapper.esp
 *Stones of Solitude.esp
 *DepthsOfSkyrim.esp - Cloaks.esp Patch.esp
+*CivilWarQuestlineFixedAF - JK's Palace of the Kings Patch.esp
 *DepthsOfSkyrim.esp - Skyrim Project Optimization - Full ESL Version.esm - USSEP Patch - Patch.esp
 *HappyLittleTrees.esp - Verdant Patch.esp
 *UMW - Vanilla Additions.esp
@@ -586,7 +591,6 @@
 *Whiterun Basement Fix.esp
 *DynamicWindSkyrim.esp
 *Diverse Fences BOS.esp
-*Wildfire.esp
 *MehrunesDagonShrine.esp
 *AtronachForgeImproved.esp
 *RevoicedSkyp Sleeping Expanded.esp
@@ -647,6 +651,22 @@
 *Use Telekinesis on Traps.esp
 *iHUD.esp
 *iHUD - Settings Loader.esp
+*Mehrunes Razor - Vanilla Instant Kill.esp
+*ICH - Closed Daedric Helmets.esp
+*CivilWarQuestlineFixedAF - ITSPF and Clever Prisoner Patch.esp
+*CivilWarQuestlineFixedAF - Even Better Quest Objectives Patch.esp
+*Immersive Weapons.esp - CivilWarQuestlineFixedAF.esp Patch.esp
+*IW - USSEP - CivilWarQuestlineFixedAF.esp Patch.esp
+*RUSTIC SOULGEMS - Unsorted.esp
+*AdamantBard.esp
+*Next-Gen Decapitations.esp
+*DF - Official Creature Pack.esp
+*DF - Official Humanoid Pack.esp
+*Summermyst - UAVS Fixes.esp
+*DAK - Food Ownership Prompt Patch.esp
+*Balanced More Valuable Pelts.esp
+*Balanced More Valuable Pelts - Bruma.esp
+*RangedBlockRecoilFix.esp
 *Aetherius.esp
 *AetheriusNPCSpellAbsorb.esp
 *ApprenticeAetherius.esp
@@ -669,6 +689,7 @@
 *JKs Candlehearth Hall - Alternate Start Patch.esp
 *JKs Sleeping Giant Inn - Alternate Start Patch.esp
 *Alternate Start - Bruma 2.0 Patch.esp
+*JKs Castle Dour - Alternate Start patch.esp
 *NoGrassINCaves.esp
 *NoGrassINCaves.esp - USSEP Patch.esp
 *Modern Brawl Bug Fix.esp
