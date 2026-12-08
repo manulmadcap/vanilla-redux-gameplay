@@ -348,6 +348,8 @@
 +[skse] - True Hunter - fewer animals per square meter
 +[skse] - Standing Stealth
 +[skse] - Stealth Fixes - SKSE
++Better Stealth AI for Followers
+-[cs] - Realistic AI Detection (RAID)
 +Realistic AI Detection (RAID)
 +[skse] - Regional Save Names
 +[skse] - Unique Region Names Framework
@@ -355,7 +357,6 @@
 +[skse] - Dynamic Lowered Hoods Fixes
 +[skse] - Dynamic Lowered Hoods
 +[skse] - Dynamic Armor Variants Extended
-+Better Stealth AI for Followers
 +Run For Your Lives
 +Scared of Shootings - NPCs react to aiming bows
 +Immersive Dying Nurelion - The White Phial Quest - Sleeping Expanded Patch
@@ -788,6 +789,7 @@
 +Assorted mesh fixes
 +Bowlegged jump animation fix
 -Fixes - Meshes_separator
++[skse] - Goat's RaceMenu Overlay FPS Helper
 +[pandora] - Bash Bug Fix - Behavior Version
 +Ranged Block Recoil Fix
 +[skse] - Player Face Discoloration Fix

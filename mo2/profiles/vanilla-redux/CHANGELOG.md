@@ -1,5 +1,34 @@
 # Modlist Changelog
 
+## Version 1.1.1
+
+### Updating and Breaking Changes
+
+- Ensure that there are no wildfires active in the world.
+- Enter a building and ensure that you are not in combat. Then save the game and exit.
+
+### Summary
+
+- Adjusted **Realistic AI Detection (RAID)** installation to be better balanced with the lighting and sneak mods.
+- **Added:** 2 mods
+- **Removed:** 0 mods
+- **Updated:** 0 mods
+
+### Added Mods
+
+- [cs] - Realistic AI Detection (RAID)
+- [skse] - Goat's RaceMenu Overlay FPS Helper
+
+### Removed Mods
+
+No mods removed.
+
+### Updated Mods
+
+No mods updated.
+
+---
+
 ## Version 1.1.0
 
 ### Summary
@@ -172,7 +201,7 @@ No mods removed.
 - [custom] - Blade and Blunt - Bruma - Killmove Fixes Patch: Unknown → 11/14/2026
 - [custom] - Blade and Blunt - USSEP Patch: Unknown → 8/24/2026
 - [custom] - Cloaks of Skyrim - Bruma Patch: Unknown → 11/16/2026
-- [custom] - Crash Fix Compendium - Settings: Unknown → 
+- [custom] - Crash Fix Compendium - Settings: Unknown →
 - [custom] - Diverse Farm Fences - Desaturated Textures - Vanilla: 11/4/2026 → 11/10/2026
 - [custom] - Dynamic Follower Banter - Custom Settings Patch: Unknown → 11/17/2026
 - [custom] - DynDOLOD 3 - Generated Object LOD: Unknown → 11/19/2026
@@ -184,11 +213,11 @@ No mods removed.
 - [custom] - Jumping Attack - First Person Drawn Bow Patch: Unknown → 11/17/2026
 - [custom] - Jumping Attack - Jumping While Swinging Patch: Unknown → 11/19/2026
 - [custom] - Landscape Fixes For Grass Mods - Verdant Tweaks - Depths of Skyrim Patch: Unknown → 10/27/2026
-- [custom] - mammoths have more than one tusk - Simple Hunting Overhaul Patch: Unknown → 
+- [custom] - mammoths have more than one tusk - Simple Hunting Overhaul Patch: Unknown →
 - [custom] - Missives - Worldspace Additions - Bruma Patch: Unknown → 11/16/2026
 - [custom] - No Grass in Objects - Generated Grass Cache: 11/3/2026 → 11/13/2026
 - [custom] - Object Categorization Framework - Bruma Patch: Unknown → 11/14/2026
-- [custom] - Pandora Behavior Engine Plus - Settings: Unknown → 
+- [custom] - Pandora Behavior Engine Plus - Settings: Unknown →
 - [custom] - Radiant Quest Point System - Missives - Bruma Fixes Patch: Unknown → 11/14/2026
 - [custom] - Revert Skyrim AE Main Menu Logo Color: Unknown → 11/18/2026
 - [custom] - Simple Hunting Overhaul - Beyond Skyrim Bruma Patch: Unknown → 11/15/2026
@@ -197,12 +226,12 @@ No mods removed.
 - [custom] - Stamina Regeneration 50 Percent Increase: Unknown → 11/20/2026
 - [custom] - Survival Mode Improved - Bruma Patch: Unknown → 11/16/2026
 - [custom] - TexGen - Generated LOD Textures: 11/3/2026 → 11/13/2026
-- [custom] - TK Dodge NG - Settings: Unknown → 
+- [custom] - TK Dodge NG - Settings: Unknown →
 - [custom] - True Hunter - Bruma Patch: Unknown → 11/16/2026
 - [custom] - Unaggressive Dragon Priests Fix - Bruma Patch: Unknown → 11/16/2026
 - [custom] - Use Those Horses - Bruma Patch: Unknown → 11/16/2026
 - [custom] - Verdant - Missing Grass Texture Patch: Unknown → 10/14/2026
-- [custom] - Wayfarer - Settings: Unknown → 
+- [custom] - Wayfarer - Settings: Unknown →
 - [custom] - xLODGen - Generated Terrain LODs: 11/3/2026 → 11/13/2026
 - [custom] - Zim's Immersive Artifacts - Survival Mode Improved Patch: Unknown → 9/18/2026
 - [pandora] - Pandora Behaviour Engine Plus - Preview Version: Unknown → 5.0-preview-baf97f0
@@ -229,7 +258,7 @@ No mods removed.
 - [skse] - Use Telekinesis on Traps: Unknown → 0.2.3
 - [skse] - Wayfarer - A Convenient Camping Framework: 2.9 → 3.5
 - [skse] - Wayfarer -Embers XD Patch: Unknown → 1.0
-- Bashed Patch, SkyPatcher, Overwrites_separator: Unknown → 
+- Bashed Patch, SkyPatcher, Overwrites_separator: Unknown →
 - Beyond Skyrim - Assets SE - 2.0.1: Unknown → 2026.11.14
 - Beyond Skyrim - Bruma SE - 2.0.1: Unknown → 2.0.1
 - BSAssets SE - Pandora Patch - 2026.11.11: Unknown → 2026.11.11

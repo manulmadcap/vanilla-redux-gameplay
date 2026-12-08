@@ -8,7 +8,7 @@ Wabbajack modlist installer by *ManulMadcap*
 <table stlyle="border: none;">
 <tr>
 <td><img src="https://github.com/manulmadcap/vanilla-redux-gameplay/blob/main/docs/images/icon-wabbajack.png" width="64px" /></td>
-<td><a href="https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_6c5bd2ef-6eb2-46cb-ba78-7cb78356b804">Download on Wabbajack</a></td>
+<td><a href="https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_6421e298-8b69-4a57-ac7e-d0fdb38c70b9">Download on Wabbajack</a></td>
 <td><img src="https://github.com/manulmadcap/vanilla-redux-gameplay/blob/main/docs/images/icon-discord.png" width="72px" /></td>
 <td><a href="https://discord.gg/D9EbH5rnY">Join us on Discord</a></td>
 </tr>
@@ -60,7 +60,7 @@ A full list of mods included in the modlist can be found [here](https://loadorde
 | **Game** | GOG Skyrim Special Edition | Steam version is **not supported** |
 | **Operating System** | Windows 10/11 (64bit) | Linux is **not** compatible |
 | **CPU** | 4 Core/ 4 Threads | Intel i5-7500 or newer or AMD equivalent. ARM & 32bit **not** supported. |
-| **RAM** | 16 GB | 32 GB preferrable |
+| **RAM** | 16 GB | 32 GB preferred |
 | **GPU** | 4 GB Vram | Nvidia 970 or AMD R9 390 or newer |
 | **Space** | 150 GB | Solid-state drive (SSD) required for 90 GB of the 150 GB total size. |
 
@@ -106,7 +106,7 @@ Prior to installing the **Vanilla Redux** modlist, please complete the following
 Downloading and installing the **Vanilla Redux** modlist can take a while depending on your internet connection and depending on whether you have [Nexus Mods Premium](https://www.nexusmods.com/premium). To install the **Vanilla Redux** modlist, complete the following steps:
 
 1. Close Wabbajack if it's open.
-1. Download the **Vanilla Redux** `.wabbajack` file from the [Wabbajack CDN](https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_6c5bd2ef-6eb2-46cb-ba78-7cb78356b804).
+1. Download the **Vanilla Redux** `.wabbajack` file from the [Wabbajack CDN](https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_6421e298-8b69-4a57-ac7e-d0fdb38c70b9).
 1. Open the `Vanilla Redux - Gameplay.wabbajack` file with Wabbajack.
 1. For `Installation Location`, choose a location close to the root of the drive, not in a protected folder/location, and on the same solid-state drive as the install of the GOG version of Skyrim (For example, `C:\wabbajack\vanilla-redux-gameplay`).
 1. For `Downloads Location`, it's generally recommended to let Wabbajack automatically set this (Wabbajack sets it to same path as `Installation Location` except with `\downloads` added to it). However, this can be set to any other location or drive in order to save solid-state drive space.
@@ -332,7 +332,7 @@ No support is officially provided for users who added, modified, or removed mods
 
 <!--
 modlist_metadata:
-  version: "1.1.0"
+  version: "1.1.1"
   name: "vanilla-redux-gameplay"
   pretty_name: "Vanilla Redux - Gameplay"
   author: "ManulMadcap"
@@ -343,5 +343,5 @@ modlist_metadata:
   machine_url: "VanillaRedux/VanillaReduxGameplay"
   image: "https://raw.githubusercontent.com/manulmadcap/vanilla-redux-gameplay/refs/heads/main/docs/images/vanilla-redux-gameplay-thumbnail.jpg"
   load_order_library: "https://loadorderlibrary.com/lists/vanilla-redux-gameplay"
-  wabbajack_cdn: "https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_6c5bd2ef-6eb2-46cb-ba78-7cb78356b804"
+  wabbajack_cdn: "https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_6421e298-8b69-4a57-ac7e-d0fdb38c70b9"
 -->
