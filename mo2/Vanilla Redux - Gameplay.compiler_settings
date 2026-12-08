@@ -3,7 +3,7 @@
   "Source": "G:\\skyrim-anniversary-edition\\wabbajack-uncompiled\\vanilla-redux-gameplay",
   "Downloads": "G:\\skyrim-anniversary-edition\\wabbajack-uncompiled\\vanilla-redux-gameplay\\downloads",
   "Game": "SkyrimSpecialEdition",
-  "OutputFile": "G:\\skyrim-anniversary-edition\\wabbajack-compiled\\vanilla-redux-gameplay\\1.1.0\\Vanilla Redux - Gameplay.wabbajack",
+  "OutputFile": "G:\\skyrim-anniversary-edition\\wabbajack-compiled\\vanilla-redux-gameplay\\1.1.1\\Vanilla Redux - Gameplay.wabbajack",
   "ModListImage": "G:\\skyrim-anniversary-edition\\wabbajack-compiled\\vanilla-redux-gameplay\\git\\docs\\images\\vanilla-redux-gameplay-thumbnail.jpg",
   "UseGamePaths": false,
   "UseTextureRecompression": false,
@@ -15,7 +15,7 @@
   "ModListReadme": "https://github.com/manulmadcap/vanilla-redux-gameplay/blob/main/README.md",
   "ModListWebsite": "https://github.com/manulmadcap/vanilla-redux-gameplay",
   "ModListCommunity": "https://discord.gg/D9EbH5rnY",
-  "ModlistVersion": "1.1.0",
+  "ModlistVersion": "1.1.1",
   "PublishUpdate": false,
   "MachineUrl": "VanillaRedux/VanillaReduxGameplay",
   "AutoGenerateReport": true,
@@ -497,7 +497,8 @@
     "Skyrim - Vanilla Redux.lnk",
     "utilities\\loot\\_userdata_do_not_delete\\prelude\\prelude.yaml.metadata.toml",
     "utilities\\loot\\_userdata_do_not_delete\\settings.toml",
-    "utilities\\loot\\_userdata_do_not_delete\\games\\Skyrim Special Edition\\masterlist.yaml.metadata.toml"
+    "utilities\\loot\\_userdata_do_not_delete\\games\\Skyrim Special Edition\\masterlist.yaml.metadata.toml",
+    "utilities\\loot\\_userdata_do_not_delete\\games\\Skyrim Special Edition\\userlist.yaml"
   ],
   "Include": [
     "mods\\[custom] - Terrain LOD - Single Color Flat Noise\\textures\\terrain\\noise.dds",
@@ -551,6 +552,6 @@
     "utilities\\loot\\_userdata_do_not_delete\\LOOTDebugLog.txt"
   ],
   "AlwaysEnabled": [],
-  "Version": "1.1.0",
+  "Version": "1.1.1",
   "Description": null
 }
