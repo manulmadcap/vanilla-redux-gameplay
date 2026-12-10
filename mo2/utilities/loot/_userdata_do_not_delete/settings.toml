@@ -35,11 +35,11 @@ right = 100
 top = 0
 
 [window]
-bottom = 1362
-left = 53
+bottom = 1365
+left = 50
 maximised = false
-right = 1329
-top = 87
+right = 1326
+top = 90
 
 [[games]]
 folder = 'FalloutNV'

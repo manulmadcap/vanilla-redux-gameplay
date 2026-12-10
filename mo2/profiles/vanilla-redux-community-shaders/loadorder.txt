@@ -10,7 +10,6 @@ ccBGSSSE037-Curios.esl
 ccBGSSSE025-AdvDSGS.esm
 _ResourcePack.esl
 unofficial skyrim special edition patch.esp
-Vanilla Scripts Enhanced.esl
 Skyrim Project Optimization - Full ESL Version.esm
 ATLM.esp
 True Light.esp
@@ -687,11 +686,17 @@ Reverb Interior Sounds Expansion_VolumeSlider_Rain.esp
 Reverb Interior Sounds Expansion_VolumeSlider_Thunder.esp
 AcousticTemplateFixes_ReverbInteriorSounds.esp
 Summermyst - UAVS Fixes.esp
-DAK - Food Ownership Prompt Patch.esp
 Balanced More Valuable Pelts.esp
 Balanced More Valuable Pelts - Bruma.esp
 RangedBlockRecoilFix.esp
 Realistic AI Detection 3 - High Interior, Medium Exterior.esp
+Immersive Armors - Sovngarde Outfit Patch.esp
+AlchemyAdjustments - Custom Settings Patch.esp
+Royal Armory - No Quest Patch.esp
+b612.esp
+SkyInteract.esp
+HotkeyReminder.esp
+DAK - Ownership Prompt Patch.esp
 Aetherius.esp
 AetheriusNPCSpellAbsorb.esp
 ApprenticeAetherius.esp
@@ -715,6 +720,7 @@ JKs Candlehearth Hall - Alternate Start Patch.esp
 JKs Sleeping Giant Inn - Alternate Start Patch.esp
 Alternate Start - Bruma 2.0 Patch.esp
 JKs Castle Dour - Alternate Start patch.esp
+Modlist Startup Helper - Alternate Start Live Another Life.esp
 Window Shadows Ultimate.esp
 Window Shadows Ultimate Supplement.esp
 True Light - WSU patch.esp

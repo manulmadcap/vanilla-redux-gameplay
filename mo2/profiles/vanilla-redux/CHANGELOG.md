@@ -1,5 +1,75 @@
 # Modlist Changelog
 
+## Version 1.1.2
+
+### Updating and Breaking Changes
+
+- Ensure that there are no wildfires active in the world.
+- Enter a building and ensure that you are not in combat. Then save the game and exit.
+
+### Summary
+
+- Added a startup message that displays on new playthroughs and the option to display the modlist's key bindings.
+- Further fixed the ownership for items displayed by Dynamic Activation Key prompts in **[custom] - Dynamic Activation Key - Ownership Prompt Patch**.
+- Disabled **[temporary] - Enhanced Worldspace Maps - xLODGen Resource** which was accidentally left enabled for the `vanilla-redux` MO2 profile.
+- Swapped **Vanilla Scripting Enhancements** to its loose files version.
+- Flagged the following `.esp` plugins as an ESL:
+    - `DAK - Food Ownership Prompt Patch.esp`
+    - `Mehrunes Razor - Vanilla Instant Kill.esp`
+    - `Jumping Attack - Jumping While Swinging Patch.esp`
+    - `Jumping Attack - First Person Drawn Bow Patch.esp`
+    - `Dynamic Follower Banter - Custom Settings Patch.esp`
+    - `Cloaks of Skyrim - Bruma 2.0 Patch.esp`
+- **Added:** 16 mods
+- **Removed:** 2 mods
+- **Updated:** 17 mods
+
+### Added Mods
+
+- [custom] - Alchemy Potions and Food Adjustments - Custom Settings Patch
+- [custom] - Dynamic Activation Key - Ownership Prompt Patch
+- [custom] - Follower Equip Control - Settings
+- [custom] - Hotkey Reminder - Settings
+- [custom] - Immersive Armors - Sovngarde Outfit Fix
+- [custom] - Modlist Startup Helper Utility - Disable Combo-Key Patch
+- [custom] - powerofthree's Tweaks - Settings
+- [custom] - Royal Armory - No Quest Patch
+- [custom] - SKSE Menu Framework - Settings
+- [skse] - B612 - my little asteroid of useful UI components
+- [skse] - Follower Equip Control
+- [skse] - Hotkey Reminder
+- [skse] - Modlist Startup Helper Utility
+- [skse] - SkyInteract
+- ImGui Icons
+- PrivateEye's Royal Armory - Reforged
+
+### Removed Mods
+
+- [custom] Dynamic Activation Key - Food Prompt Patch
+- [skse] - Controller Support for SkyUI's Favorites Menu Groups
+
+### Updated Mods
+
+- [custom] - Cloaks of Skyrim - Bruma Patch: 11/16/2026 → 12/8/2026
+- [custom] - Dynamic Follower Banter - Custom Settings Patch: 12/7/2026 → 12/8/2026
+- [custom] - Jumping Attack - First Person Drawn Bow Patch: 11/17/2026 → 12/8/2026
+- [custom] - Jumping Attack - Jumping While Swinging Patch: 11/19/2026 → 12/8/2026
+- [custom] - Zim's Immersive Artifacts - Revert Mehrunes Razor Patch: 11/24/2026 → 12/8/2026
+- [skse] - AI Pathing Freeze Fix: 1.1 → 2.1
+- [skse] - Base Object Swapper: 3.5 → 4.0
+- [skse] - Crash Logger SSE AE VR - PDB support: 1.27 → 1.29.1
+- [skse] - Creature Motion: 1.6.2 → 1.6.3
+- [skse] - Disabled Reference Integrity Fix (SKSE): 1.5 → 1.6
+- [skse] - Faster Loadscreens: 1.0.5.1 → 1.1.2
+- [skse] - Faster Objects: 1.0.3 → 1.0.4
+- [skse] - Faster Shadows: 1.1.1 → 1.1.2
+- [skse] - Occlusion Limit Fix: 1.0.2 → 1.0.3
+- [skse] - powerofthree's Tweaks: 1.16 → 1.18
+- [skse] - Save and Load Accelerator for SKSE Cosaves - S.L.A.C.K: 1.5.1 → 1.5.2
+- [skse] - SKSE Menu Framework: 3.18 → 3.24
+
+---
+
 ## Version 1.1.1
 
 ### Updating and Breaking Changes

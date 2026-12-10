@@ -22,7 +22,7 @@
 +Happy Little Trees Add-On - DynDOLOD 3
 +LOD Model Library for DynDOLOD
 +Far Object LOD Improvement Project SSE
-+[temporary] - Enhanced Worldspace Maps - xLODGen Resource
+-[temporary] - Enhanced Worldspace Maps - xLODGen Resource
 -[temporary] - Bruma - All Fixes for Custom LODs - xLODGen Resources
 -[temporary] - Indistinguishable Billboards for Skyrim SE
 -[temporary] - xLODGen Resource - SSE Terrain Tamriel
@@ -194,6 +194,8 @@
 +Zim's Immersive Artifacts
 +[custom] - Artifact of Might - USSEP Patch
 +Artifact of Might
++[custom] - Royal Armory - No Quest Patch
++PrivateEye's Royal Armory - Reforged
 +Royal Armory - New Artifacts
 +[custom] - Heavy Armory Enchanted - Summermyst Patch
 +Heavy Armory Enchanted
@@ -215,6 +217,7 @@
 +[custom] - Immersive Weapons - Blade and Blunt Patch
 +[custom] - Immersive Weapons - USSEP Patch
 +Immersive Weapons
++[custom] - Immersive Armors - Sovngarde Outfit Fix
 +[custom] - Immersive Armors - USSEP Patch
 +[skse] - Immersive Armors - Script Free and Skypatched
 +[custom] - Immersive Armors - Script Free Shield Rack Patch
@@ -257,6 +260,8 @@
 +[skse] - Dismiss Friendly Conjured Creatures
 +[skse] - Press E to Heal Followers - NPC Stuck in Bleedout Fix Patch
 +[skse] - Press E to Heal Followers
++[custom] - Follower Equip Control - Settings
++[skse] - Follower Equip Control
 +[skse] - Simple Follower Framework
 +Balanced More Valuable Pelts
 +[custom] - Carry Your Carcasses - Simple Hunting Overhaul - Immersive Prices - Adjusted Values Patch
@@ -273,6 +278,7 @@
 +[custom] - Passive Weapon Enchantment Recharging - Settings
 +[skse] - Passive Weapon Enchantment Recharging - Settings Loader
 +[skse] - Passive Weapon Enchantment Recharging
++[custom] - Alchemy Potions and Food Adjustments - Custom Settings Patch
 +[custom] - Alchemy Potions and Food Adjustments - Rare Curios Patch - USSEP Patch
 +[custom] - Alchemy Potions and Food Adjustments - USSEP Patch
 +[custom] - Alchemy Potions and Food Adjustments - Balmora Blue Patch
@@ -323,7 +329,7 @@
 +[skse] - Aetherius - A Race Overhaul
 +[skse] - Custom Skills Framework
 +Mundus - A Standing Stone Overhaul
-+[custom] Dynamic Activation Key - Food Prompt Patch
++[custom] - Dynamic Activation Key - Ownership Prompt Patch
 +[skse] - Dynamic Activation Key - Addons Collection
 +[custom] - Dynamic Activation Key - MCM - Settings
 +[skse] - Dynamic Activation Key - MCM
@@ -454,6 +460,12 @@
 +The Pigeon's Nest - Assortment of small mods and fixes
 +Pristine Vanilla Movement
 -Animations and Camera Changes_separator
++[custom] - Modlist Startup Helper Utility - Disable Combo-Key Patch
++[skse] - Modlist Startup Helper Utility
++[custom] - Hotkey Reminder - Settings
++[skse] - Hotkey Reminder
++[skse] - SkyInteract
++[skse] - B612 - my little asteroid of useful UI components
 +[custom] - Revert Skyrim AE Main Menu Logo Color
 +[skse] - Hotkey Atlas (Keyboard Mouse Gamepad)
 +[custom] - Breath Meter - Settings
@@ -462,14 +474,16 @@
 +[skse] - Security Overhaul SKSE - Lock Add-ons
 +[skse] - Security Overhaul SKSE - Extra Locks - 11 New Locks
 +[skse] - Security Overhaul SKSE - Lock Variations
-+[skse] - I4 Weapon Icons Overhaul
 +[custom] - Even Better Quest Objectives SE - All In One Patch
 +Even Better Quest Objectives SE - EBQO SE
 +Font Overhaul - Natural Typefaces for Skyrim -- FONTS
++[skse] - I4 Weapon Icons Overhaul
 +[skse] - Mysticism - I4 Dispel Icon
 +[skse] - Scion - Custom I4 Icons
 +[skse] - Blade and Blunt - I4 icons
 +[skse] - The Handy Icon Collection Collective
++[skse] - Inventory Interface Information Injector Improved - I5
++[skse] - Inventory Interface Information Injector - I4
 +[skse] - Quest Item Icon
 +[skse] - Dynamic Inventory Icon Injector
 +[skse] - Skeuomorphism of Skyrim - Immersive Plaque Reading Interface
@@ -478,8 +492,6 @@
 +[skse] - QuickLoot IE - A QuickLoot EE Fork
 +[custom] - TrueHUD - Settings
 +[skse] - TrueHUD - HUD Additions
-+[skse] - Inventory Interface Information Injector Improved - I5
-+[skse] - Inventory Interface Information Injector - I4
 +[skse] - Contextual Crosshair
 +[skse] - Gamepad Button Freer
 +[skse] - Simple Activate SKSE
@@ -488,7 +500,6 @@
 +[skse] - Immersive HUD - iHUD Special Edition
 +[skse] - Race Menu GOG Bug Fix 1.6.1179
 +[skse] - RaceMenu
-+[skse] - Controller Support for SkyUI's Favorites Menu Groups
 +[skse] - Fix Note Icon for SkyUI (SKSE64 plugin)
 +[skse] - Wider MCM Menu for SkyUI
 +[skse] - Quest Journal Fix for SkyUI
@@ -1006,11 +1017,14 @@
 +[skse] - PapyrusUtil SE - Modders Scripting Utility Functions
 +[skse] - powerofthree's Papyrus Extender
 +[skse] - MCM Memory - Settings Backup and Restore
++[custom] - SKSE Menu Framework - Settings
 +[skse] - SKSE Menu Framework
++ImGui Icons
 +[skse] - MCM Helper
 +[custom] - SkyUI - Settings
 +[skse] - SkyUI
 -Frameworks_separator
++[custom] - powerofthree's Tweaks - Settings
 +[skse] - powerofthree's Tweaks
 +[skse] - SSE Display Tweaks
 +[root] - SSE Engine Fixes (skse64 plugin) - Preloader

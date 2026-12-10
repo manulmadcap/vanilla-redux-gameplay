@@ -123,10 +123,48 @@
         "fileName": "",
         "group": "DLL",
         "masters": [],
-        "name": "SSE v1.6.629+ (\"Anniversary Edition\")",
+        "name": "SSE/AE v1.7.99+ (\"Anniversary/Special Edition\")",
+        "selectionState": "Available",
+        "step": "Main",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          },
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "operator": "And"
+            },
+            "type": "Optional"
+          },
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "operator": "And"
+            },
+            "type": "Optional"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "DLL",
+        "masters": [],
+        "name": "SSE/AE v1.6.1170 (\"Anniversary/Special Edition\")",
         "selectionState": "Selected",
         "step": "Main",
         "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "operator": "And"
+            },
+            "type": "Optional"
+          },
           {
             "dependencies": {
               "fileDependencies": [],
@@ -151,6 +189,13 @@
         "selectionState": "Available",
         "step": "Main",
         "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "operator": "And"
+            },
+            "type": "Optional"
+          },
           {
             "dependencies": {
               "fileDependencies": [],
@@ -276,7 +321,7 @@
         "fileName": "",
         "group": "DLL",
         "masters": [],
-        "name": "SSE/AE v1.7.99+ (\"Anniversary/Special Edition\")",
+        "name": "SSE/AE v1.7.104+ (\"Anniversary/Special Edition\")",
         "selectionState": "Available",
         "step": "Main",
         "typePatterns": [
@@ -87369,6 +87414,3792 @@
             "type": "Recommended"
           }
         ]
+      }
+    ]
+  },
+  {
+    "displayName": "B.O.O.B.I.E.S (aka Immersive Icons)",
+    "modId": 89241,
+    "options": [
+      {
+        "fileName": "BOOBIES_ImmersiveIcons.esp",
+        "group": "Main Module",
+        "masters": [
+          "SkyUI_SE.esp"
+        ],
+        "name": "Core Files",
+        "selectionState": "Available",
+        "step": "Beautifully Overhauled and Objectively Better Icons Enhanced for SkyUI",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Main Module",
+        "masters": [],
+        "name": "Only Files for AIT",
+        "selectionState": "Selected",
+        "step": "Beautifully Overhauled and Objectively Better Icons Enhanced for SkyUI",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "AIT.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Ancient Draugr",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "AncientDraugr.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Cassandra Apocrypha UNP",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Cassandra Apocrypha UNP.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Cassandra Frost Witch",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Cassandra Frost Witch.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Celes Rogue Armor UNP",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Celes Rogue Armor UNP.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Celes Tarot Outfit Cloth UNP",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Celes Tarot Outfit Cloth UNP.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Celes Nightingale Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Celes Nightingale Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Crimson Blood Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Crimson Blood Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Christmas Bunny Outfit",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DX Christmas Bunny Outfit.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Dark Knight Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DX Dark Knight Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Daughter of the Sea",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DX Daughter of the Sea.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Druid Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DX Druid Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Gwelda Dawnguard Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Gwelda Dawnguard Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Gwelda Red Riding Hood",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Gwelda Red Riding Hood.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Gwelda Vampire",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Gwelda Vampire.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Gwelda Witch",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Gwelda Witch.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Merta Assassin Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Merta Assassin Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Merta Black Rose Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Merta Black Rose Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Morenn Outfit",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DX Morenn Outfit.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Necromancer Robes",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DX Necromancer Robes.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Sotteta Huntress Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Sotteta Huntress Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Sotteta Necromancer Outfit",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Sotteta Necromancer Outfit.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Spartan Bard Outfit",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Spartan Bard Outfit.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Stella Mithril Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Stella Mithril Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Tembtra Thief Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Tembtra Thief Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Ursine Armor Pack",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Ursine Armor Pack.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Witch Hunter Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - DX Armors",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DX Witch Hunter Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Apocalypse - Magic of Skyrim",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Magic",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Apocalypse - Magic of Skyrim.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Arclight",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Magic",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Arclight.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Astral Magic 2",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Magic",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Astral.esl",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Inquisition",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Magic",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Inquisition - Spell Addon.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Sonic Magic",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Magic",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Shockwave.esl",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Storm Calling Magic",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Magic",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "StormCalling.esl",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Aegean Sentinel Halberd",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "FGCAegeanSentinelHalberd.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Animated Armoury",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "NewArmoury.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Blade Staff of Skyrim",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "BladeStaff.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "CL's Rapier",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "CL's Rapier.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Cosmo-War Scythe",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "war scythe.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Fire Emblem Killer Weapons",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "KillerWeapons.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Hammerfell Armory SE",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Hammerfell Armory SE.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Heavy Armory - New Weapons",
+        "selectionState": "Selected",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "PrvtI_HeavyArmory.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "JaySuS Swords SE",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "JSwords.esm",
+                  "state": "Active"
+                },
+                {
+                  "file": "JSwordsD.esm",
+                  "state": "Active"
+                }
+              ],
+              "operator": "Or"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Insanity's Sorrow",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Insanity's Sorrow.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "InsanitySorrow Weapons Pack",
+        "selectionState": "Selected",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "InsanitySorrow Weapons Pack.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Katana Crafting",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "KatanaCrafting.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Nicos Twinblades SE",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Nicos Twinblades.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Quarterstaff SE",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Quarterstaff.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Rapier and Dirk by Flarescale",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Rapier_and_Dirk_by_Flarescale.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Royal Armory",
+        "selectionState": "Selected",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "PrvtIRoyalArmory.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Scythe Of The Crow Mother",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "ScytheOfTheCrow.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Silverthorn Weaponry",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Austio Weapons.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Skyblivion's Akaviri Warblade",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "AKWarblade_Kazuhide.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Spear Of Leonidas",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "SpearOfLeonidas.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Spear Fantasy",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Spear Fantasy.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Twinblades Of Skyrim",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "TwinbladesOfSkyrim.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Yol'Kreh Scythes",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Pure Weapons",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Yol'Kreh Scythes.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Dark Elf Blader",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Skimpîes and Bikinies",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "[Ryan Reos] Dark Elf Blader.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Dragonscale Bikini Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Skimpîes and Bikinies",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DragonscaleBikini.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Draugr Bikini Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Skimpîes and Bikinies",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DraugrBikini.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Stalhrim Bikini SSE",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Skimpîes and Bikinies",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "StalhrimBikini.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "TAWOBA - The Amazing World of Bikini Armors REMASTERED",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Skimpîes and Bikinies",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "The Amazing World of Bikini Armors REMASTERED.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "TEWOBA - The Expanded World of Bikini Armors",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - Skimpîes and Bikinies",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "(Pumpkin)-TEWOBA-TheExpandedWorldofBikiniArmor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Asura Guard Armor Support",
+        "masters": [],
+        "name": "Asuras Guard [Armor] - Heavy Version",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Asuras Guard [Armor].esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Asura Guard Armor Support",
+        "masters": [],
+        "name": "Asuras Guard [Armor] - Light Version",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Asuras Guard [Armor].esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "AddItemMenu - Ultimate Mod Explorer",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "AddItemMenuSE.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Armor of Intrigue",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Armor of Intrigue.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Bandolier Bags and Pouches",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Dr_Bandolier.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Billyro Ultimate Swords Anthology",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Billyro's Weapons.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Black Widow Outfit",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Black Widow Outfit.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Beyond Skyrim - Bruma",
+        "selectionState": "Selected",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "BSAssets.esm",
+                  "state": "Active"
+                },
+                {
+                  "file": "BSHeartland.esm",
+                  "state": "Active"
+                }
+              ],
+              "operator": "Or"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Book Of Shadows",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Book Of Shadows.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "[Christine] Dragon Gladiator",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "[Christine] Dragon Gladiator.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "[Christine] Dragon Fighter",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "[Christine] Dragon Fighter.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "[Christine] Queen Blade",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "[Christine] Queens Blade.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "[COCO] Shadow Assassin",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "[COCO] Shadow Assassin.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Complete Crafting Overhaul Remastered",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Complete Crafting Overhaul_Remastered.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Creation Club Content",
+        "selectionState": "Selected",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "ccbgssse002-exoticarrows.esl",
+                  "state": "Active"
+                },
+                {
+                  "file": "ccbgssse003-zombies.esl",
+                  "state": "Active"
+                },
+                {
+                  "file": "ccbgssse010-petdwarvenarmoredmudcrab.esl",
+                  "state": "Active"
+                },
+                {
+                  "file": "ccbgssse014-spellpack01.esl",
+                  "state": "Active"
+                },
+                {
+                  "file": "ccbgssse025-advdsgs.esm",
+                  "state": "Active"
+                },
+                {
+                  "file": "ccbgssse035-petnhound.esl",
+                  "state": "Active"
+                },
+                {
+                  "file": "ccbgssse067-daedinv.esm",
+                  "state": "Active"
+                },
+                {
+                  "file": "cckrtsse001_altar.esl",
+                  "state": "Active"
+                },
+                {
+                  "file": "ccvsvsse003-necroarts.esl",
+                  "state": "Active"
+                }
+              ],
+              "operator": "Or"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Crystalwind Estate",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Crystalwind_Estate.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Cutting Room Floor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Cutting Room Floor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Daedric Reaper Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Daedric Reaper Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Dawnguard Arsenal",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DawnguardArsenal.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Detailed NPCs - Blanket Scarves for NPCs",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DNPCsBlanketScarf.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Detailed NPCs - Scarves for NPCs",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DNPCsScarvesAIO.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Demon Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Demon Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "DM BDOR Pack by Team TAL",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DM BDOR Pack by Team TAL.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Dragon Plate Brazen Renewal",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DragonPlateBrazen.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Ebony Damascus Blades",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Ebony Damascus Blades.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "EGIL Shadow of Akavir",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "EGIL Shadow of Akavir.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Elemental Destruction Magic Redux",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Elemental Destruction Magic Redux.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "ESO The Breton Knight HDT-SMP",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "The Legends-Breton Knight.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Face Masks of Skyrim",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "FaceMasksOfSkyrim.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Firebrand Scarf",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Firebrand Scarf.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "GR Inari Ears and Tails SMP",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "GR Inari EarsTails SMP.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Heart of the Reach",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "HeartOfTheReach.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Helps To Have A Compass",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Helps To Have A Compass.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Helps To Have A Map",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Helps To Have A Map.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Hunterborn",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Hunterborn.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Inigo",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Inigo.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Interesting NPCs",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "3DNPC.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Instincts - Animal Taming in Skyrim",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Instincts - Animal Taming in Skyrim.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "League of Assassins Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "League of Assassins Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Legacy of the Dragonborn",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "LegacyoftheDragonborn.esm",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Legacy of the Dragonborn - The Curator's Companion",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DBM_RelicNotifications.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Legends of Aetherium",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "LegendsOfAetherium.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Mihail Monsters and Animals",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "mihailaegisofthesigil.esp",
+                  "state": "Active"
+                },
+                {
+                  "file": "mihailashgolem.esp",
+                  "state": "Active"
+                },
+                {
+                  "file": "mihailbanekins.esp",
+                  "state": "Active"
+                },
+                {
+                  "file": "mihailesobonecolossus.esp",
+                  "state": "Active"
+                },
+                {
+                  "file": "mihailgrummite.esp",
+                  "state": "Active"
+                },
+                {
+                  "file": "mihailhelhest.esp",
+                  "state": "Active"
+                },
+                {
+                  "file": "mihailmountainlion.esp",
+                  "state": "Active"
+                },
+                {
+                  "file": "mihailogrim.esp",
+                  "state": "Active"
+                },
+                {
+                  "file": "mihailruinachs.esp",
+                  "state": "Active"
+                },
+                {
+                  "file": "mihailscampstandalone.esp",
+                  "state": "Active"
+                },
+                {
+                  "file": "mihailstormgolem.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "Or"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Miracles of Skyrim",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "DS2Miracles.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Mysterious Knight - CBBE-TBD-UUNP SE",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "[dint999] MysteriousKnightSet.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Nether's Follower Framework",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "nwsFollowerFramework.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Object Categorization Framework (OCF)",
+        "selectionState": "Selected",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "OCF.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Odin - Skyrim Magic Overhaul",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Odin - Skyrim Magic Overhaul.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Organized Bandits of Skyrim",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "OBIS SE.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Pierced Ears - Earrings SE",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "NosPiercedEarsAll.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Project AHO",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Dwarfsphere.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Regalia Of The Scorned",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "RegaliaOfTheScorned.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Relationship Dialogue Overhaul",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Relationship Dialogue Overhaul.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Rosa Round-Bottom",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "RosaFollower.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Simple Wearable Lantern",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "QwibLantern.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Skyrim Underground",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "AKSkyrimUnderground.esm",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Skyrims Unique Treasures",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "SkyrimsUniqueTreasures.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Toccata",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Toccata.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Triumvirate - Mage Archetypes",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Triumvirate - Mage Archetypes.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Twilight Princess Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Twilight Princess Armor.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Undeath Remastered",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Undeath.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Unslaad",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Unslaad.esm",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Vigilant",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Vigilant.esm",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Viridian Armor - Color Variations",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Viridian Armor - Color Variations.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Viridian Knight Armor",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "KSA_vdk.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Wet and Cold",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "WetandCold.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Wild Huntress",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "WildHuntress.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Wintersun - Faiths of Skyrim",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Wintersun - Faiths of Skyrim.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Select Mods To Support",
+        "masters": [],
+        "name": "Wyrmstooth",
+        "selectionState": "Available",
+        "step": "Keyword Item Distribution Modules - All the rest",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Wyrmstooth.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "displayName": "Aura's Inventory Tweaks",
+    "modId": 68557,
+    "options": [
+      {
+        "fileName": "",
+        "group": "I4 Install Type",
+        "masters": [],
+        "name": "All-In-One (recommended)",
+        "selectionState": "Selected",
+        "step": "Aura's Inventory Tweaks"
+      },
+      {
+        "fileName": "",
+        "group": "I4 Install Type",
+        "masters": [],
+        "name": "Modular",
+        "selectionState": "Available",
+        "step": "Aura's Inventory Tweaks"
+      },
+      {
+        "fileName": "",
+        "group": "I4 Install Type",
+        "masters": [],
+        "name": "Skip",
+        "selectionState": "Available",
+        "step": "Aura's Inventory Tweaks"
+      },
+      {
+        "fileName": "",
+        "group": "SkyUI Config Install Type",
+        "masters": [],
+        "name": "Advanced Sorting (AIT default)",
+        "selectionState": "Available",
+        "step": "Aura's Inventory Tweaks"
+      },
+      {
+        "fileName": "",
+        "group": "SkyUI Config Install Type",
+        "masters": [],
+        "name": "Alternate Advanced Sorting",
+        "selectionState": "Available",
+        "step": "Aura's Inventory Tweaks"
+      },
+      {
+        "fileName": "",
+        "group": "SkyUI Config Install Type",
+        "masters": [],
+        "name": "Name Sorting (SkyUI default)",
+        "selectionState": "Selected",
+        "step": "Aura's Inventory Tweaks"
+      },
+      {
+        "fileName": "",
+        "group": "SkyUI Config Install Type",
+        "masters": [],
+        "name": "Skip",
+        "selectionState": "Available",
+        "step": "Aura's Inventory Tweaks"
+      },
+      {
+        "fileName": "",
+        "group": "Icon Color Patch",
+        "masters": [],
+        "name": "None",
+        "selectionState": "Selected",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "I4\\Color Patch\\DD\\AIT_DearDiary.esp",
+        "group": "Icon Color Patch",
+        "masters": [
+          "SkyUI_SE.esp",
+          "AIT.esp"
+        ],
+        "name": "Dear Diary",
+        "selectionState": "Available",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "I4\\Color Patch\\DDDM Warm\\AIT_DDDM-Warm.esp",
+        "group": "Icon Color Patch",
+        "masters": [
+          "SkyUI_SE.esp",
+          "AIT.esp"
+        ],
+        "name": "Dear Diary Dark Mode (warm)",
+        "selectionState": "Available",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "I4\\Color Patch\\DD\\AIT_DearDiary.esp",
+        "group": "Icon Color Patch",
+        "masters": [
+          "SkyUI_SE.esp",
+          "AIT.esp"
+        ],
+        "name": "Dwemer Readius",
+        "selectionState": "Available",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "I4\\Color Patch\\The Adventurer Theme\\AIT_AdventurerTheme.esp",
+        "group": "Icon Color Patch",
+        "masters": [
+          "SkyUI_SE.esp",
+          "AIT.esp"
+        ],
+        "name": "The Adventurer Theme",
+        "selectionState": "Available",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "",
+        "group": "Survival Mod (Apparel)",
+        "masters": [],
+        "name": "None or Unsupported or SAS",
+        "selectionState": "Selected",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "",
+        "group": "Survival Mod (Food)",
+        "masters": [],
+        "name": "None or Unsupported or SAS",
+        "selectionState": "Selected",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "",
+        "group": "Survival Mod (Food)",
+        "masters": [],
+        "name": "CC Survival Mode",
+        "selectionState": "Available",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "",
+        "group": "Survival Mod (Food)",
+        "masters": [],
+        "name": "My Survival Mode",
+        "selectionState": "Available",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "",
+        "group": "Survival Mod (Food)",
+        "masters": [],
+        "name": "SunHelm",
+        "selectionState": "Available",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "",
+        "group": "Survival Mod (Food)",
+        "masters": [],
+        "name": "Survival Mode Improved",
+        "selectionState": "Selected",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "I4\\Main Modular\\AIT-Weapons.esp",
+        "group": "Modular Install",
+        "masters": [
+          "SkyUI_SE.esp"
+        ],
+        "name": "Weapons",
+        "selectionState": "Available",
+        "step": "More I4 Options",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "flagDependencies": [
+                {
+                  "flag": "ModularI4",
+                  "value": "On"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "I4\\Main Modular\\AIT-Armor.esp",
+        "group": "Modular Install",
+        "masters": [
+          "SkyUI_SE.esp"
+        ],
+        "name": "Armor",
+        "selectionState": "Available",
+        "step": "More I4 Options",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "flagDependencies": [
+                {
+                  "flag": "ModularI4",
+                  "value": "On"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "I4\\Main Modular\\AIT-Ingestibles.esp",
+        "group": "Modular Install",
+        "masters": [
+          "SkyUI_SE.esp"
+        ],
+        "name": "Potions and Food",
+        "selectionState": "Available",
+        "step": "More I4 Options",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "flagDependencies": [
+                {
+                  "flag": "ModularI4",
+                  "value": "On"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "I4\\Main Modular\\AIT-Scrolls.esp",
+        "group": "Modular Install",
+        "masters": [
+          "SkyUI_SE.esp"
+        ],
+        "name": "Scrolls",
+        "selectionState": "Available",
+        "step": "More I4 Options",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "flagDependencies": [
+                {
+                  "flag": "ModularI4",
+                  "value": "On"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "I4\\Main Modular\\AIT-Ingredients.esp",
+        "group": "Modular Install",
+        "masters": [
+          "SkyUI_SE.esp"
+        ],
+        "name": "Ingredients",
+        "selectionState": "Available",
+        "step": "More I4 Options",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "flagDependencies": [
+                {
+                  "flag": "ModularI4",
+                  "value": "On"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "I4\\Main Modular\\AIT-Books.esp",
+        "group": "Modular Install",
+        "masters": [
+          "SkyUI_SE.esp"
+        ],
+        "name": "Books",
+        "selectionState": "Available",
+        "step": "More I4 Options",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "flagDependencies": [
+                {
+                  "flag": "ModularI4",
+                  "value": "On"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "I4\\Main Modular\\AIT-Keys.esp",
+        "group": "Modular Install",
+        "masters": [
+          "SkyUI_SE.esp"
+        ],
+        "name": "Keys",
+        "selectionState": "Available",
+        "step": "More I4 Options",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "flagDependencies": [
+                {
+                  "flag": "ModularI4",
+                  "value": "On"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "I4\\Main Modular\\AIT-MiscItems.esp",
+        "group": "Modular Install",
+        "masters": [
+          "SkyUI_SE.esp"
+        ],
+        "name": "Misc. Items",
+        "selectionState": "Available",
+        "step": "More I4 Options",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "flagDependencies": [
+                {
+                  "flag": "ModularI4",
+                  "value": "On"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "I4\\Main Modular\\AIT-Spells.esp",
+        "group": "Modular Install",
+        "masters": [
+          "SkyUI_SE.esp"
+        ],
+        "name": "Spells",
+        "selectionState": "Available",
+        "step": "More I4 Options",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [],
+              "flagDependencies": [
+                {
+                  "flag": "ModularI4",
+                  "value": "On"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Icon Color Patch",
+        "masters": [],
+        "name": "None",
+        "selectionState": "Selected",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "I4\\Color Patch\\DD\\AIT_DearDiary.esp",
+        "group": "Icon Color Patch",
+        "masters": [
+          "SkyUI_SE.esp",
+          "AIT.esp"
+        ],
+        "name": "Dear Diary",
+        "selectionState": "Available",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "I4\\Color Patch\\DDDM Warm\\AIT_DDDM-Warm.esp",
+        "group": "Icon Color Patch",
+        "masters": [
+          "SkyUI_SE.esp",
+          "AIT.esp"
+        ],
+        "name": "Dear Diary Dark Mode (warm)",
+        "selectionState": "Available",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "I4\\Color Patch\\DD\\AIT_DearDiary.esp",
+        "group": "Icon Color Patch",
+        "masters": [
+          "SkyUI_SE.esp",
+          "AIT.esp"
+        ],
+        "name": "Dwemer Readius",
+        "selectionState": "Available",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "I4\\Color Patch\\The Adventurer Theme\\AIT_AdventurerTheme.esp",
+        "group": "Icon Color Patch",
+        "masters": [
+          "SkyUI_SE.esp",
+          "AIT.esp"
+        ],
+        "name": "The Adventurer Theme",
+        "selectionState": "Available",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "",
+        "group": "Survival Mod (Apparel)",
+        "masters": [],
+        "name": "None or Unsupported or SAS",
+        "selectionState": "Selected",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "",
+        "group": "Survival Mod (Food)",
+        "masters": [],
+        "name": "None or Unsupported or SAS",
+        "selectionState": "Selected",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "",
+        "group": "Survival Mod (Food)",
+        "masters": [],
+        "name": "CC Survival Mode",
+        "selectionState": "Available",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "",
+        "group": "Survival Mod (Food)",
+        "masters": [],
+        "name": "My Survival Mode",
+        "selectionState": "Available",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "",
+        "group": "Survival Mod (Food)",
+        "masters": [],
+        "name": "SunHelm",
+        "selectionState": "Available",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "",
+        "group": "Survival Mod (Food)",
+        "masters": [],
+        "name": "Survival Mode Improved",
+        "selectionState": "Selected",
+        "step": "More I4 Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Default",
+        "selectionState": "Selected",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Default (extended)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary (alternate)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary (Aura's)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary Dark Mode (warm)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary Dark Mode (white)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dwemer Readius",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Edge UI (v0.45-0.50)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Edge UI (v0.55)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Horizons UI",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "The Adventurer Theme",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Untarnished UI",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Default",
+        "selectionState": "Selected",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Default (extended)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary (alternate)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary (Aura's)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary Dark Mode (warm)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary Dark Mode (white)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dwemer Readius",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Edge UI (v0.45-0.50)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Edge UI (v0.55)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Horizons UI",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "The Adventurer Theme",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Untarnished UI",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Default",
+        "selectionState": "Selected",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Default (extended)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary (alternate)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary (Aura's)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary Dark Mode (warm)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dear Diary Dark Mode (white)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Dwemer Readius",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Edge UI (v0.45-0.50)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Edge UI (v0.55)",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Horizons UI",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "The Adventurer Theme",
+        "selectionState": "Available",
+        "step": "More Config Options"
+      },
+      {
+        "fileName": "",
+        "group": "Text Colors (and Menu Width)",
+        "masters": [],
+        "name": "Untarnished UI",
+        "selectionState": "Available",
+        "step": "More Config Options"
       }
     ]
   }
