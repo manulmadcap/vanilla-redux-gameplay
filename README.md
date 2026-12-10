@@ -8,7 +8,7 @@ Wabbajack modlist installer by *ManulMadcap*
 <table stlyle="border: none;">
 <tr>
 <td><img src="https://github.com/manulmadcap/vanilla-redux-gameplay/blob/main/docs/images/icon-wabbajack.png" width="64px" /></td>
-<td><a href="https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_6421e298-8b69-4a57-ac7e-d0fdb38c70b9">Download on Wabbajack</a></td>
+<td><a href="https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_4fb534bc-00a6-4ddf-ae0d-5097ccd44584">Download on Wabbajack</a></td>
 <td><img src="https://github.com/manulmadcap/vanilla-redux-gameplay/blob/main/docs/images/icon-discord.png" width="72px" /></td>
 <td><a href="https://discord.gg/D9EbH5rnY">Join us on Discord</a></td>
 </tr>
@@ -48,6 +48,15 @@ Wabbajack modlist installer by *ManulMadcap*
 ## Preamble
 
 The **Vanilla Redux - Gameplay** modlist includes a variety of mods that improve upon the vanilla Skyrim gameplay while staying true to its roots and vision.
+
+- Dozens of stability improvement mods and crash fixes.
+- Hundreds of new weapons, armors, and spells that fit seemlessly into the world.
+- Several of Simonrim's gameplay overhaul mods.
+- More intuitive and realistic sneak mechanics.
+- Improved and less restrictive movement, including dodging.
+- More followers based on the player's Speech level.
+- A secondary Mod Organizer 2 profile with Community Shaders installed.
+- And hundreds of other mods and tweaks to enhance the classic Skyrim experience!
 
 A full list of mods included in the modlist can be found [here](https://loadorderlibrary.com/lists/vanilla-redux-gameplay).
 
@@ -106,7 +115,7 @@ Prior to installing the **Vanilla Redux** modlist, please complete the following
 Downloading and installing the **Vanilla Redux** modlist can take a while depending on your internet connection and depending on whether you have [Nexus Mods Premium](https://www.nexusmods.com/premium). To install the **Vanilla Redux** modlist, complete the following steps:
 
 1. Close Wabbajack if it's open.
-1. Download the **Vanilla Redux** `.wabbajack` file from the [Wabbajack CDN](https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_6421e298-8b69-4a57-ac7e-d0fdb38c70b9).
+1. Download the **Vanilla Redux** `.wabbajack` file from the [Wabbajack CDN](https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_4fb534bc-00a6-4ddf-ae0d-5097ccd44584).
 1. Open the `Vanilla Redux - Gameplay.wabbajack` file with Wabbajack.
 1. For `Installation Location`, choose a location close to the root of the drive, not in a protected folder/location, and on the same solid-state drive as the install of the GOG version of Skyrim (For example, `C:\wabbajack\vanilla-redux-gameplay`).
 1. For `Downloads Location`, it's generally recommended to let Wabbajack automatically set this (Wabbajack sets it to same path as `Installation Location` except with `\downloads` added to it). However, this can be set to any other location or drive in order to save solid-state drive space.
@@ -177,6 +186,8 @@ The Wabbajack log files can be found in the version folder that gets automatical
 * The modlist is safe for work (SFW). No nudity or sexual content.
 * Screenshots are taken using the print screen `PrtScn` keyboard key and are saved to `<installation location>\overwrite\`.
 
+***
+
 ### Modlist Gameplay Changes Quick Start Guide
 
 * New games start off in the character creation menu.
@@ -212,15 +223,16 @@ The Wabbajack log files can be found in the version folder that gets automatical
   * Detection is heavily based on lighting and NPC line-of-sight, and sound to a lesser degree.
   * You are harder to detect when crouching in bushes.
   * Sneak attacks can be performed while standing as long as you are undetected.
-* An additional follower can be recruited to your party for every 30 speech levels that are gained.
+* An additional follower can be recruited to your party for every 30 speech levels that you gain.
 * Camping system added and hunting gameplay overhauled.
 * Lockpicking and pickpocketing have had their skill tree combines into one.
 * Many perks have been slightly modified.
-* There are dozens of new weapons, armor, and spells to acquire.
+* There are hundreds of new weapons, armor, and spells to acquire.
 * Many things in the world that can be interacted with now have an alternate action that can be used by holding `SHIFT` or `LT`.
-  * Resting at campfires instead of cooking at them.
-  * Directly opening the inventory of a follower or horse.
-  * Picking up an animal's corpse while hunting in order to bring it back to town.
+  * Rest at campfires instead of cooking at them.
+  * Directly open the inventory of a follower or horse.
+  * Directly open the trade menu with a shopkeeper.
+  * Pick up an animal's corpse while hunting in order to bring it back to town to sell.
 * Auto saves have been overhauled.
   * Traditional Skyrim auto saves and quicksaves have been replaced with normal "hard" saves (Still triggered automatically by the game).
     This was done due to the fact that traditional auto saves and quicksaves are notoriously unreliable and have the potential to corrupt save games.
@@ -234,6 +246,8 @@ The Wabbajack log files can be found in the version folder that gets automatical
     * And only if another auto save has not occurred in the past 3 minutes.
   * When in game, do not enable any of the auto save settings in the normal Skyrim `Settings > Gameplay` menu.
     Press `F12` to display the SKSE Menu and expand the `Auto Saver` section to change auto save settings.
+
+***
 
 ### Notable Mods
 
@@ -268,6 +282,7 @@ The Wabbajack log files can be found in the version folder that gets automatical
     * [Unarmed perk tree](https://www.nexusmods.com/skyrimspecialedition/mods/59790)
   * Followers:
     * [Simple Follower Framework](https://www.nexusmods.com/skyrimspecialedition/mods/174017)
+    * [Follower Equip Control](https://www.nexusmods.com/skyrimspecialedition/mods/175124)
     * Additional follower available every 30 Speech levels.
   * Hunting:
     * [Simple Hunting Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/95943)
@@ -322,6 +337,8 @@ Only the latest version of the modlist is officially supported. No exceptions.
 
 If you encounter bugs with the modlist, open a new issue [here](https://github.com/manulmadcap/vanilla-redux-gameplay/issues). Please check for existing issues first.
 
+Users can also join our Discord server [here](https://discord.gg/D9EbH5rnY) and use one of the support channels.
+
 No support is officially provided for users who added, modified, or removed mods. Official support is only provided for the latest version of the modlist without any modifications made to it.
 
 ## Author Information, Credits, and Licensing
@@ -332,7 +349,7 @@ No support is officially provided for users who added, modified, or removed mods
 
 <!--
 modlist_metadata:
-  version: "1.1.1"
+  version: "1.1.2"
   name: "vanilla-redux-gameplay"
   pretty_name: "Vanilla Redux - Gameplay"
   author: "ManulMadcap"
@@ -343,5 +360,5 @@ modlist_metadata:
   machine_url: "VanillaRedux/VanillaReduxGameplay"
   image: "https://raw.githubusercontent.com/manulmadcap/vanilla-redux-gameplay/refs/heads/main/docs/images/vanilla-redux-gameplay-thumbnail.jpg"
   load_order_library: "https://loadorderlibrary.com/lists/vanilla-redux-gameplay"
-  wabbajack_cdn: "https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_6421e298-8b69-4a57-ac7e-d0fdb38c70b9"
+  wabbajack_cdn: "https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_4fb534bc-00a6-4ddf-ae0d-5097ccd44584"
 -->

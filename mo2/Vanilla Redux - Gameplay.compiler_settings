@@ -3,7 +3,7 @@
   "Source": "G:\\skyrim-anniversary-edition\\wabbajack-uncompiled\\vanilla-redux-gameplay",
   "Downloads": "G:\\skyrim-anniversary-edition\\wabbajack-uncompiled\\vanilla-redux-gameplay\\downloads",
   "Game": "SkyrimSpecialEdition",
-  "OutputFile": "G:\\skyrim-anniversary-edition\\wabbajack-compiled\\vanilla-redux-gameplay\\1.1.1\\Vanilla Redux - Gameplay.wabbajack",
+  "OutputFile": "G:\\skyrim-anniversary-edition\\wabbajack-compiled\\vanilla-redux-gameplay\\1.1.2\\Vanilla Redux - Gameplay.wabbajack",
   "ModListImage": "G:\\skyrim-anniversary-edition\\wabbajack-compiled\\vanilla-redux-gameplay\\git\\docs\\images\\vanilla-redux-gameplay-thumbnail.jpg",
   "UseGamePaths": false,
   "UseTextureRecompression": false,
@@ -11,11 +11,11 @@
   "MaxVerificationTime": "00:01:00",
   "ModListName": "Vanilla Redux - Gameplay",
   "ModListAuthor": "ManulMadcap",
-  "ModListDescription": "A Skyrim Anniversary Edition (GOG 1.6.1179) modlist that includes a variety of mods that improve upon the vanilla Skyrim gameplay while staying true to its roots and vision.",
+  "ModListDescription": "A Skyrim Anniversary Edition (GOG 1.6.1179) modlist that includes a variety of mods that improve upon the vanilla Skyrim gameplay while staying true to its roots and vision.\r\n\r\n- Dozens of stability improvement mods and crash fixes.\r\n- Hundreds of new weapons, armors, and spells that fit seemlessly into the world.\r\n- Several of Simonrim\u0027s gameplay overhaul mods.\r\n- More intuitive and realistic sneak mechanics.\r\n- Improved and less restrictive movement, including dodging.\r\n- More followers based on the player\u0027s Speech level.\r\n- A secondary Mod Organizer 2 profile with Community Shaders installed.\r\n- And hundreds of other mods and tweaks to enhance the classic Skyrim experience!",
   "ModListReadme": "https://github.com/manulmadcap/vanilla-redux-gameplay/blob/main/README.md",
   "ModListWebsite": "https://github.com/manulmadcap/vanilla-redux-gameplay",
   "ModListCommunity": "https://discord.gg/D9EbH5rnY",
-  "ModlistVersion": "1.1.1",
+  "ModlistVersion": "1.1.2",
   "PublishUpdate": false,
   "MachineUrl": "VanillaRedux/VanillaReduxGameplay",
   "AutoGenerateReport": true,
@@ -498,7 +498,16 @@
     "utilities\\loot\\_userdata_do_not_delete\\prelude\\prelude.yaml.metadata.toml",
     "utilities\\loot\\_userdata_do_not_delete\\settings.toml",
     "utilities\\loot\\_userdata_do_not_delete\\games\\Skyrim Special Edition\\masterlist.yaml.metadata.toml",
-    "utilities\\loot\\_userdata_do_not_delete\\games\\Skyrim Special Edition\\userlist.yaml"
+    "utilities\\loot\\_userdata_do_not_delete\\games\\Skyrim Special Edition\\userlist.yaml",
+    "mods\\[custom] - Alchemy Potions and Food Adjustments - Custom Settings Patch",
+    "mods\\[custom] - Dynamic Activation Key - Ownership Prompt Patch",
+    "mods\\[custom] - Follower Equip Control - Settings",
+    "mods\\[custom] - Hotkey Reminder - Settings",
+    "mods\\[custom] - Immersive Armors - Sovngarde Outfit Fix",
+    "mods\\[custom] - Modlist Startup Helper Utility - Disable Combo-Key Patch",
+    "mods\\[custom] - powerofthree\u0027s Tweaks - Settings",
+    "mods\\[custom] - Royal Armory - No Quest Patch",
+    "mods\\[custom] - SKSE Menu Framework - Settings"
   ],
   "Include": [
     "mods\\[custom] - Terrain LOD - Single Color Flat Noise\\textures\\terrain\\noise.dds",
@@ -552,6 +561,6 @@
     "utilities\\loot\\_userdata_do_not_delete\\LOOTDebugLog.txt"
   ],
   "AlwaysEnabled": [],
-  "Version": "1.1.1",
+  "Version": "1.1.2",
   "Description": null
 }
