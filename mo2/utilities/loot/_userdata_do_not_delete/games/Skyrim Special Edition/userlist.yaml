@@ -882,3 +882,22 @@ plugins:
     after:
       - 'Window Shadows Ultimate.esp'
       - 'unofficial skyrim special edition patch.esp'
+
+  - name: 'Immersive Armors - Sovngarde Outfit Patch.esp'
+    after:
+      - 'Hothtrooper44_ArmorCompilation.esp'
+      - 'Hothtrooper44_Armor_Ecksstra.esp'
+      - 'AZ_IADistribution.esp'
+
+  - name: 'AlchemyAdjustments - Custom Settings Patch.esp'
+    after: [ 'AlchemyAdjustments.esp' ]
+
+  - name: 'Royal Armory - No Quest Patch.esp'
+    after: [ 'PrvtIRoyalArmory.esp' ]
+
+  - name: 'DAK - Ownership Prompt Patch.esp'
+    after:
+      - 'ImmersiveInteractions.esp'
+      - 'Dynamic Activation Key.esp'
+      - 'Dynamic Activation Key - Addons Collection.esp'
+      - 'Dynamic Activation Key - MCM.esp'

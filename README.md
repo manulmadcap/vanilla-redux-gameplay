@@ -171,7 +171,7 @@ The Wabbajack log files can be found in the version folder that gets automatical
 * When in game, in the controls settings, make sure that `Sprint` is set to `LSHIFT`.
 * When in game, press `F5` to perform a normal save (This is no longer a quick save).
 * When in game, do not enable any of the auto save settings in the normal Skyrim `Settings > Gameplay` menu.
-  * Press `F1` to display the SKSE Menu and expand the `Auto Saver` section to change auto save settings.
+  * Press `F12` to display the SKSE Menu and expand the `Auto Saver` section to change auto save settings.
 * Large number of saves will slow down how fast the game can save, potentially taking a couple seconds to save instead of a quarter second.
   * For the fastest save times, keep only a maximum of 15 saves at a time.
 * The modlist is safe for work (SFW). No nudity or sexual content.
@@ -233,7 +233,7 @@ The Wabbajack log files can be found in the version folder that gets automatical
     * On discovering a location.
     * And only if another auto save has not occurred in the past 3 minutes.
   * When in game, do not enable any of the auto save settings in the normal Skyrim `Settings > Gameplay` menu.
-    Press `F1` to display the SKSE Menu and expand the `Auto Saver` section to change auto save settings.
+    Press `F12` to display the SKSE Menu and expand the `Auto Saver` section to change auto save settings.
 
 ### Notable Mods
 
