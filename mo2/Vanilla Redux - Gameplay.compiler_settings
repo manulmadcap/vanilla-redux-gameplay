@@ -508,7 +508,11 @@
     "mods\\[custom] - Sjolthryn - Landscape Fixes For Grass Mods Patch",
     "mods\\[custom] - Sjolthryn - Redoran Guard Weapons - USSEP Patch",
     "mods\\[custom] - Sjolthryn - Tel Mithryn Patch",
-    "mods\\[custom] - Sjolthryn - USSEP Patch"
+    "mods\\[custom] - Sjolthryn - USSEP Patch",
+    "mods\\All Thieves Guild Jobs Concurrently\\AllThievesGuildJobsConcurrently.modgroups",
+    "mods\\Steelfeathers\u0027 Assorted Patches and Tweaks - JK\u0027s Sinderion Field Laboratory\\JK\u0027s Sinderion\u0027s Field Laboratory_SFTweaks.modgroups",
+    "mods\\Better Tel Mithryn\\Tel Mithryn.modgroups",
+    "mods\\Sjolthryn\\Sjolthryn.modgroups"
   ],
   "Include": [
     "mods\\[custom] - Terrain LOD - Single Color Flat Noise\\textures\\terrain\\noise.dds",

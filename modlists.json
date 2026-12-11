@@ -21,19 +21,19 @@
             "$type": "Links, Wabbajack.Lib",
             "image": "https://raw.githubusercontent.com/manulmadcap/vanilla-redux-gameplay/refs/heads/main/docs/images/vanilla-redux-gameplay-thumbnail.jpg",
             "readme": "https://github.com/manulmadcap/vanilla-redux-gameplay/blob/main/README.md",
-            "download": "https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_4fb534bc-00a6-4ddf-ae0d-5097ccd44584",
+            "download": "https://build.wabbajack.org/authored_files/download/Vanilla%20Redux%20-%20Gameplay.wabbajack_598fd8ad-c906-426e-9bbf-bfbce04ebbac",
             "machineURL": "VanillaReduxGameplay",
             "discordURL": "https://discord.gg/D9EbH5rnY"
         },
         "download_metadata": {
-            "Hash": "8SLHydpT+VY=",
-            "Size": 204567076,
-            "NumberOfArchives": 900,
-            "SizeOfArchives": 65165860366,
-            "NumberOfInstalledFiles": 238553,
-            "SizeOfInstalledFiles": 89443589429,
-            "TotalSize": 154609449795
+            "Hash": "9gUkDQMMgJQ=",
+            "Size": 117664617,
+            "NumberOfArchives": 909,
+            "SizeOfArchives": 65490728095,
+            "NumberOfInstalledFiles": 238592,
+            "SizeOfInstalledFiles": 89804270389,
+            "TotalSize": 155294998484
         },
-        "version": "1.1.2"
+        "version": "1.1.3"
     }
 ]
