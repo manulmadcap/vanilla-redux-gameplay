@@ -42,8 +42,8 @@ Hearthfires Houses Building Fix.bsa
 Extended Guard Dialogue.bsa
 Guard Dialogue Overhaul.bsa
 Extended Bandit Dialogue.bsa
-NAT-ENB.bsa
 NAT-ENB - Textures.bsa
+NAT-ENB.bsa
 gildergreen regrown.bsa
 aMidianBorn_Book of Silence.bsa
 imp_helm_legend.bsa
@@ -70,8 +70,8 @@ Stormcrown.bsa
 BladeAndBlunt.bsa
 Parry.bsa
 MysticismMagic.bsa
-LostGrimoire.bsa
 LostGrimoire - Textures.bsa
+LostGrimoire.bsa
 Journeyman.bsa
 Starfrost.bsa
 AlchemyAdjustments.bsa
@@ -80,10 +80,10 @@ Next-Gen Decapitations.bsa
 DF - Official Creature Pack.bsa
 DF - Official Humanoid Pack.bsa
 Dismembering Framework.bsa
-Summermyst - Enchantments of Skyrim.bsa
 Summermyst - Enchantments of Skyrim - Textures.bsa
-Hothtrooper44_ArmorCompilation.bsa
+Summermyst - Enchantments of Skyrim.bsa
 Hothtrooper44_Armor_Ecksstra.bsa
+Hothtrooper44_ArmorCompilation.bsa
 Lore Weapon Expansion.bsa
 PrvtI_HeavyArmory.bsa
 PrvtIRoyalArmory.bsa
@@ -91,8 +91,8 @@ ZIA_Complete Pack.bsa
 ZIA_Complete Pack - Textures.bsa
 ArteFake.bsa
 Prvti_AshenArmory.bsa
-JKs Skyrim - Textures.bsa
 JKs Skyrim.bsa
+JKs Skyrim - Textures.bsa
 JK's Haelga's Bunkhouse.bsa
 JK's Understone Keep.bsa
 JK's The Winking Skeever.bsa
@@ -109,8 +109,8 @@ JK's Dragonsreach.bsa
 JK's Blue Palace.bsa
 JK's Tel Mithryn.bsa
 JK's Castle Dour.bsa
-JK's The Bards College.bsa
 JK's The Bards College - Textures.bsa
+JK's The Bards College.bsa
 JK's College of Winterhold.bsa
 JK's College of Winterhold - Textures.bsa
 JK's Sky Haven Temple.bsa
@@ -129,10 +129,12 @@ Riften Docks Overhaul - Textures.bsa
 Raven Rock.bsa
 SolstheimLighthouse.bsa
 HoldBorderBanners.bsa
-BSAssets - Textures.bsa
 BSAssets.bsa
+BSAssets - Textures.bsa
 BSHeartland.bsa
 BSHeartland - Textures.bsa
 Alternate Start - Bruma.bsa
+Sjolthryn.bsa
+Sjolthryn - Textures.bsa
 Missives - Boards Redone.bsa
 Missives - Boards Redo - Solstheim.bsa

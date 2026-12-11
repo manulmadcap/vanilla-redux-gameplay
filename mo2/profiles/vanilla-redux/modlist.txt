@@ -8,11 +8,13 @@
 -[cs] - DynDOLOD 3 - Modgroups
 -[cs] - DynDOLOD 3 - Generated Object LOD
 -[cs] - TexGen - Generated LOD Textures
+-[cs] - No Grass in Objects - Generated Grass Cache
 -[cs] - ACMOS Road Generator - Generated Roads
 -[cs] - xLODGen - Generated Terrain LODs
 +[custom] - DynDOLOD 3 - Modgroups
 +[custom] - DynDOLOD 3 - Generated Object LOD
 +[custom] - TexGen - Generated LOD Textures
++[custom] - No Grass in Objects - Generated Grass Cache
 +[custom] - ACMOS Road Generator - Generated Roads
 +[custom] - xLODGen - Generated Terrain LODs
 +[skse] - CoMAP - Common Marker Addon Project
@@ -32,6 +34,9 @@
 +[custom] - Pandora Behavior Engine Plus - Output
 +[NoDelete] - Overwrite Backup
 -Bashed Patch, SkyPatcher, Overwrites_separator
++Less Tedious Thieves Guild - NG
++[custom] - All Thieves Guild Jobs Concurrently - USSEP Patch
++All Thieves Guild Jobs Concurrently
 +Radiant Quest Point System - Missives Worldspace Additions Beyond Skyrim Bruma Patch
 +Radiant Quest Point System - Missives Worldspace Additions Solstheim Patch
 +Radiant Quest Point System - Missives Patch
@@ -52,6 +57,12 @@
 +[custom] - Missives - USSEP Patch
 +Missives
 +Paarthurnax - Quest Expansion
++[custom] - Sjolthryn - Landscape Fixes For Grass Mods Patch
++[custom] - Sjolthryn - JK's Tel Mithryn - Better Tel Mithryn Patch
++[custom] - Sjolthryn - Tel Mithryn Patch
++[custom] - Sjolthryn - USSEP Patch
++[custom] - Sjolthryn - Redoran Guard Weapons - USSEP Patch
++Sjolthryn
 +Alternate Start Options for Beyond Skyrim - Bruma SE
 +Bruma Signs SMIM patch - SE
 +[custom] - Radiant Quest Point System - Missives - Bruma Fixes Patch
@@ -139,6 +150,7 @@
 +JK's Sadri's Used Wares
 +JK's Septimus Signus's Outpost
 +JK's Silver-Blood Inn
++Steelfeathers' Assorted Patches and Tweaks - JK's Sinderion Field Laboratory
 +JK's Sinderion's Field Laboratory
 +[custom] - JK's Sleeping Giant Inn - Alternate Start Patch
 +JK's Sleeping Giant Inn
@@ -415,6 +427,7 @@
 +[skse] - Immersive Interactions - Animated Actions - Legacy Settings Loader
 +[skse] - Immersive Interactions - Animated Actions
 +[skse] - Draugr Spear Animation
++[custom] - Jumping Attack - First Person Block Release
 +[custom] - Jumping Attack - Jumping While Swinging Patch
 +[skse] - First Person Jumping Attack Fix
 +[custom] - Jumping Attack - First Person Drawn Bow Patch
@@ -459,7 +472,9 @@
 +D13 Faster GET UP STAND UP animation vanilla friendly SSE
 +The Pigeon's Nest - Assortment of small mods and fixes
 +Pristine Vanilla Movement
--Animations and Camera Changes_separator
++Animations and Camera Changes_separator
++[custom] - Notification Filter - Settings
++[skse] - Notification Filter - Remove unwanted notifications
 +[custom] - Modlist Startup Helper Utility - Disable Combo-Key Patch
 +[skse] - Modlist Startup Helper Utility
 +[custom] - Hotkey Reminder - Settings
@@ -578,8 +593,6 @@
 +[utilities] - xEdit - Worldspaces with Grass SSEEdit Script
 +[skse] - Grass Cache Helper NG
 +Faster NGIO Grass Cache
--[cs] - No Grass in Objects - Generated Grass Cache
-+[custom] - No Grass in Objects - Generated Grass Cache
 -[cs] - No Grass In Objects - Settings
 +[custom] - No Grass In Objects - Settings
 +[skse] - No Grass In Objects
@@ -682,7 +695,9 @@
 -[custom] - Community Shaders - Shader Cache
 -[custom] - Community Shaders - Settings
 -[cs] - Community Shaders
++[skse] - Rim Lighting Removed
 -Lighting and Weather_separator
++[skse] - Considerate Followers - Followers are Silent During Dialogue
 +[custom] - Dynamic Follower Banter - Custom Settings Patch
 +[skse] - Dynamic Follower Banter
 +[custom] - Additional Music Project - The Nordic Score - Dungeons
@@ -800,6 +815,8 @@
 +Assorted mesh fixes
 +Bowlegged jump animation fix
 -Fixes - Meshes_separator
++Trespass - Trespassing in Military Forts
++[skse] - Sprint Stuttering Fix
 +[skse] - Goat's RaceMenu Overlay FPS Helper
 +[pandora] - Bash Bug Fix - Behavior Version
 +Ranged Block Recoil Fix

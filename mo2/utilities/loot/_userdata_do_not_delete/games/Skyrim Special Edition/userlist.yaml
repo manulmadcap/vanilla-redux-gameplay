@@ -901,3 +901,37 @@ plugins:
       - 'Dynamic Activation Key.esp'
       - 'Dynamic Activation Key - Addons Collection.esp'
       - 'Dynamic Activation Key - MCM.esp'
+
+  - name: 'AllThievesGuildJobsConcurrently.esp - USSEP Patch.esp'
+    after:
+      - 'AllThievesGuildJobsConcurrently.esp'
+      - 'unofficial skyrim special edition patch.esp'
+
+  - name: 'JK''s Sinderion''s Field Laboratory_SFTweaks.esp'
+    after: [ 'JK''s Sinderion''s Field Laboratory.esp' ]
+
+  - name: 'Sjolthryn - RR Guard weapons.esl - USSEP Patch.esp'
+    after:
+      - 'unofficial skyrim special edition patch.esp'
+      - 'Sjolthryn - RR Guard weapons.esl'
+
+  - name: 'Sjolthryn.esp - JK''s Tel Mithryn - Better Tel Mithryn Patch.esp Patch.esp'
+    after:
+      - 'Sjolthryn.esm'
+      - 'JK''s Tel Mithryn.esp'
+      - 'JKs Tel Mithryn - Better Tel Mithryn patch.esp'
+
+  - name: 'Sjolthryn.esm - Tel Mithryn.esp Patch.esp'
+    after:
+      - 'Sjolthryn.esm'
+      - 'Tel Mithryn.esp'
+
+  - name: 'Sjolthryn.esm - Landscape Fixes For Grass Mods.esp Patch.esp'
+    after:
+      - 'Sjolthryn.esm'
+      - 'Landscape Fixes For Grass Mods.esp'
+
+  - name: 'Sjolthryn.esm - Custom USSEP Patch.esp'
+    after:
+      - 'Sjolthryn.esm'
+      - 'unofficial skyrim special edition patch.esp'

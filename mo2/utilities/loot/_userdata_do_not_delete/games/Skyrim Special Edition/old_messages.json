@@ -45,6 +45,10 @@
             "text": "[SSEEdit v4.0.3h (Hotfix 1)](https://www.nexusmods.com/skyrimspecialedition/mods/164) found 2 ITM records. A guide to cleaning plugins using xEdit can be found [here](https://tes5edit.github.io/docs/7-mod-cleaning-and-error-checking.html#ThreeEasyStepstocleanMods)."
         },
         {
+            "pluginName": "Window Shadows Ultimate.esp",
+            "text": "It is recommended that you check the following compatibility patch compilation for this mod: [Window Shadows Ultimate - Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/151548/)"
+        },
+        {
             "pluginName": "Occlusion.esp",
             "text": "If you add, remove, or update plugins that alter WRLD/CELL records, remember to update this module with **xLODGen**."
         }

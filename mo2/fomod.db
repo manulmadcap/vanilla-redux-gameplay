@@ -91202,5 +91202,637 @@
         "step": "More Config Options"
       }
     ]
+  },
+  {
+    "displayName": "Environs - The Shrines of Talos - Patch Collection",
+    "modId": 85141,
+    "options": [
+      {
+        "fileName": "Environs - Shrines of Talos - Solitude Frescoes 2019 ESL Patch.esp",
+        "group": "Solitude and Temple Frescoes 2019 - ESL",
+        "masters": [
+          "Environs - Shrines of Talos.esp",
+          "SolitudeTempleFrescoes.esp"
+        ],
+        "name": "Solitude and Temple Frescoes 2019 - ESL",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - JK's Temple of Talos and Solitude Frescoes ESL 2019 Patch.esp",
+        "group": "Solitude and Temple Frescoes 2019 - ESL",
+        "masters": [
+          "JK's Temple of Talos.esp",
+          "Environs - Shrines of Talos.esp",
+          "SolitudeTempleFrescoes.esp"
+        ],
+        "name": "JK's Temple of Talos - Solitude and Temple Frescoes 2019 - ESL",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - Lux - JK's Temple of Talos - Solitude Frescoes 2019 ESL Patch.esp",
+        "group": "Solitude and Temple Frescoes 2019 - ESL",
+        "masters": [
+          "Environs Master Plugin.esp",
+          "Lux - Resources.esp",
+          "SolitudeTempleFrescoes.esp",
+          "JK's Temple of Talos.esp",
+          "Environs - Shrines of Talos.esp",
+          "Lux.esp",
+          "Lux - JK's Temple of Talos patch.esp"
+        ],
+        "name": "Lux - JK's Temple of Talos - Solitude and Temple Frescoes 2019 - ESL",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - Solitude Frescoes 2019 MAIN Patch.esp",
+        "group": "Solitude and Temple Frescoes 2019 - MAIN",
+        "masters": [
+          "Environs - Shrines of Talos.esp",
+          "SolitudeTempleFrescoes.esp"
+        ],
+        "name": "Solitude and Temple Frescoes 2019 - MAIN",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - JK's Temple of Talos and Solitude Frescoes 2019 MAIN Patch.esp",
+        "group": "Solitude and Temple Frescoes 2019 - MAIN",
+        "masters": [
+          "JK's Temple of Talos.esp",
+          "Environs - Shrines of Talos.esp",
+          "SolitudeTempleFrescoes.esp"
+        ],
+        "name": "JK's Temple of Talos - Solitude and Temple Frescoes 2019 - MAIN",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - Lux - JK's Temple of Talos - Solitude Frescoes 2019 MAIN Patch.esp",
+        "group": "Solitude and Temple Frescoes 2019 - MAIN",
+        "masters": [
+          "Environs Master Plugin.esp",
+          "Lux - Resources.esp",
+          "SolitudeTempleFrescoes.esp",
+          "JK's Temple of Talos.esp",
+          "Environs - Shrines of Talos.esp",
+          "Lux.esp",
+          "Lux - JK's Temple of Talos patch.esp"
+        ],
+        "name": "Lux - JK's Temple of Talos - Solitude and Temple Frescoes 2019 - MAIN",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - Lux Patch.esp",
+        "group": "Lux and JK's Temple of Talos",
+        "masters": [
+          "Environs Master Plugin.esp",
+          "Lux - Resources.esp",
+          "Environs - Shrines of Talos.esp",
+          "Lux.esp"
+        ],
+        "name": "Lux",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - JK's Temple of Talos Patch.esp",
+        "group": "Lux and JK's Temple of Talos",
+        "masters": [
+          "JK's Temple of Talos.esp",
+          "Environs - Shrines of Talos.esp"
+        ],
+        "name": "JK's Temple of Talos",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - Lux - JK's Temple of Talos Patch.esp",
+        "group": "Lux and JK's Temple of Talos",
+        "masters": [
+          "Environs Master Plugin.esp",
+          "Lux - Resources.esp",
+          "JK's Temple of Talos.esp",
+          "Environs - Shrines of Talos.esp",
+          "Lux.esp",
+          "Lux - JK's Temple of Talos patch.esp"
+        ],
+        "name": "Lux - JK's Temple of Talos",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - Lux Orbis Patch.esp",
+        "group": "Lux Orbis and JK's Skyrim",
+        "masters": [
+          "Lux Orbis.esp",
+          "Environs - Shrines of Talos.esp"
+        ],
+        "name": "Lux Orbis",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - JK's Skyrim Patch.esp",
+        "group": "Lux Orbis and JK's Skyrim",
+        "masters": [
+          "JKs Skyrim.esp",
+          "Environs - Shrines of Talos.esp"
+        ],
+        "name": "JK's Skyrim",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - Lux Orbis and JK's Skyrim Patch.esp",
+        "group": "Lux Orbis and JK's Skyrim",
+        "masters": [
+          "Lux Orbis.esp",
+          "JKs Skyrim.esp",
+          "Environs - Shrines of Talos.esp",
+          "Lux Orbis - JK's Skyrim patch.esp"
+        ],
+        "name": "Lux Orbis - JK's Skyrim",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - ELFX Patch.esp",
+        "group": "ELFX",
+        "masters": [
+          "Environs - Shrines of Talos.esp",
+          "EnhancedLightsandFX.esp"
+        ],
+        "name": "ELFX and ELFX Shadows Patch",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - ELFX - JKs Temple of Talos Patch.esp",
+        "group": "ELFX",
+        "masters": [
+          "Environs - Shrines of Talos.esp",
+          "JK's Temple of Talos.esp",
+          "EnhancedLightsandFX.esp",
+          "JKs Temple of Talos - ELFX Patch.esp"
+        ],
+        "name": "ELFX and JK's Temple of Talos Patch",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - ELFX Shadows Patch - JK's Temple of Talos Patch.esp",
+        "group": "ELFX",
+        "masters": [
+          "Environs Master Plugin.esp",
+          "EnhancedLightsandFX.esp",
+          "JK's Temple of Talos.esp",
+          "ELFX Shadows.esp",
+          "ELFX Shadows - JK Temple of Talos.esp",
+          "Environs - Shrines of Talos.esp"
+        ],
+        "name": "ELFX Shadows and JK's Temple of Talos Patch",
+        "selectionState": "Available",
+        "step": "Combos and Standalone Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - Distinct Interiors Patch.esp",
+        "group": "Other Patches",
+        "masters": [
+          "Environs - Shrines of Talos.esp",
+          "Distinct Interiors.esp"
+        ],
+        "name": "Distinct Interiors",
+        "selectionState": "Available",
+        "step": "Other Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - Lanterns of Skyrim II Patch.esp",
+        "group": "Other Patches",
+        "masters": [
+          "Lanterns Of Skyrim II.esm",
+          "Environs - Shrines of Talos.esp"
+        ],
+        "name": "Lanterns of Skyrim II",
+        "selectionState": "Available",
+        "step": "Other Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - Wraiths Patch.esp",
+        "group": "Other Patches",
+        "masters": [
+          "1wraiths.esl",
+          "Environs - Shrines of Talos.esp"
+        ],
+        "name": "Wraiths",
+        "selectionState": "Available",
+        "step": "Other Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - Immersive Creatures Patch.esp",
+        "group": "Other Patches",
+        "masters": [
+          "Environs - Shrines of Talos.esp",
+          "Skyrim Immersive Creatures Special Edition.esp"
+        ],
+        "name": "Skyrim Immersive Creatures",
+        "selectionState": "Available",
+        "step": "Other Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - Open Cities Patch.esp",
+        "group": "Other Patches",
+        "masters": [
+          "Environs - Shrines of Talos.esp",
+          "Open Cities Skyrim.esp",
+          "Unofficial Skyrim Special Edition Patch.esp"
+        ],
+        "name": "Open Cities",
+        "selectionState": "Available",
+        "step": "Other Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - aMidianBorn Content Addon Patch.esp",
+        "group": "Other Patches",
+        "masters": [
+          "Environs - Shrines of Talos.esp",
+          "aMidianBorn_ContentAddon.esp"
+        ],
+        "name": "aMidianBorn Content Addon",
+        "selectionState": "Available",
+        "step": "Other Patches"
+      },
+      {
+        "fileName": "Environs - Shrines of Talos - aMidianBorn Content Addon Patch - No CCOR.esp",
+        "group": "Other Patches",
+        "masters": [
+          "aMidianBorn_ContentAddonLight.esp",
+          "Environs - Shrines of Talos.esp"
+        ],
+        "name": "aMidianBorn Content Addon - No CCOR",
+        "selectionState": "Available",
+        "step": "Other Patches"
+      },
+      {
+        "fileName": "Environs - The Shrines of Talos - Taliesin Patch\\Environs - The Shrines of Talos - Taliesin Patch.esp",
+        "group": "Other Patches",
+        "masters": [
+          "Environs Master Plugin.esp",
+          "Environs - Shrines of Talos.esp",
+          "00Taliesin.esp"
+        ],
+        "name": "Taliesin Follower Patch",
+        "selectionState": "Available",
+        "step": "Other Patches"
+      }
+    ]
+  },
+  {
+    "displayName": "Sjolthryn",
+    "modId": 200831,
+    "options": [
+      {
+        "fileName": "",
+        "group": "Base Files",
+        "masters": [],
+        "name": "Sjolthryn",
+        "selectionState": "Selected",
+        "step": "Mod Files"
+      },
+      {
+        "fileName": "",
+        "group": "Optional Files",
+        "masters": [],
+        "name": "LODs",
+        "selectionState": "Deselected",
+        "step": "Mod Files"
+      },
+      {
+        "fileName": "",
+        "group": "Optional Files",
+        "masters": [],
+        "name": "Beyond Skyrim Integration",
+        "selectionState": "Selected",
+        "step": "Mod Files",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "BSAssets.esm",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          }
+        ]
+      },
+      {
+        "fileName": "",
+        "group": "Optional Files",
+        "masters": [],
+        "name": "RR Guard Weapons Replacer",
+        "selectionState": "Selected",
+        "step": "Mod Files"
+      },
+      {
+        "fileName": "Patches\\Sjolthryn - Miasma Patch.esp",
+        "group": "Optional Files",
+        "masters": [],
+        "name": "Miasma Integration",
+        "selectionState": "Available",
+        "step": "Mod Files",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Miasma.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          },
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Miasma.esp",
+                  "state": "Missing"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "NotUsable"
+          }
+        ]
+      },
+      {
+        "fileName": "Patches\\Sjolthryn - Sea of Spirits Patch.esp",
+        "group": "Third Party Mods",
+        "masters": [
+          "Sjolthryn.esm",
+          "Sea of Spirits.esp"
+        ],
+        "name": "Sea of Spirits",
+        "selectionState": "Available",
+        "step": "Compatibility Patches",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Sea of Spirits.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          },
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Sea of Spirits.esp",
+                  "state": "Missing"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "NotUsable"
+          }
+        ]
+      },
+      {
+        "fileName": "Patches\\Sjolthryn - Cannibal Draugr Patch.esp",
+        "group": "Third Party Mods",
+        "masters": [
+          "Sjolthryn.esm",
+          "ogCannibalDraugr.esp"
+        ],
+        "name": "Cannibal Draugr",
+        "selectionState": "Available",
+        "step": "Compatibility Patches",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "ogCannibalDraugr.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          },
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "ogCannibalDraugr.esp",
+                  "state": "Missing"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "NotUsable"
+          }
+        ]
+      },
+      {
+        "fileName": "Patches\\Sjolthryn - Bloodmoon Horker Patch.esp",
+        "group": "Third Party Mods",
+        "masters": [
+          "Sjolthryn.esm",
+          "BloodHorkers.esp"
+        ],
+        "name": "Blood Horkers",
+        "selectionState": "Available",
+        "step": "Compatibility Patches",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "BloodHorkers.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          },
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "BloodHorkers.esp",
+                  "state": "Missing"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "NotUsable"
+          }
+        ]
+      },
+      {
+        "fileName": "Patches\\Sjolthryn - Teldryn Serious Patch.esp",
+        "group": "Third Party Mods",
+        "masters": [
+          "Sjolthryn.esm",
+          "TSR_TeldrynSerious.esp"
+        ],
+        "name": "Teldryn Serious",
+        "selectionState": "Available",
+        "step": "Compatibility Patches",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "TSR_TeldrynSerious.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Required"
+          },
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "TSR_TeldrynSerious.esp",
+                  "state": "Missing"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "NotUsable"
+          }
+        ]
+      },
+      {
+        "fileName": "Patches\\Sjolthryn - Seagulls of Skyrim Patch.esp",
+        "group": "Third Party Mods",
+        "masters": [
+          "Sjolthryn.esm",
+          "SeagullsofSkyrim.esp"
+        ],
+        "name": "Seagulls of Skyrim",
+        "selectionState": "Available",
+        "step": "Compatibility Patches",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "SeagullsofSkyrim.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Required"
+          },
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "SeagullsofSkyrim.esp",
+                  "state": "Missing"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "NotUsable"
+          }
+        ]
+      },
+      {
+        "fileName": "Patches\\Sjolthryn - USSEP Patch.esp",
+        "group": "Third Party Mods",
+        "masters": [
+          "Sjolthryn.esm"
+        ],
+        "name": "USSEP",
+        "selectionState": "Selected",
+        "step": "Compatibility Patches",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Unofficial Skyrim Special Edition Patch.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          },
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Unofficial Skyrim Special Edition Patch.esp",
+                  "state": "Missing"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "NotUsable"
+          }
+        ]
+      },
+      {
+        "fileName": "Patches\\Sjolthryn - Lux Patch.esp",
+        "group": "Third Party Mods",
+        "masters": [
+          "Sjolthryn.esm",
+          "Lux - Resources.esp",
+          "Lux.esp"
+        ],
+        "name": "Lux",
+        "selectionState": "Available",
+        "step": "Compatibility Patches",
+        "typePatterns": [
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Lux.esp",
+                  "state": "Active"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "Recommended"
+          },
+          {
+            "dependencies": {
+              "fileDependencies": [
+                {
+                  "file": "Lux.esp",
+                  "state": "Missing"
+                }
+              ],
+              "operator": "And"
+            },
+            "type": "NotUsable"
+          }
+        ]
+      }
+    ]
   }
 ]
