@@ -15,13 +15,13 @@ Skyrim - Textures5.bsa
 Skyrim - Textures6.bsa
 Skyrim - Textures7.bsa
 Skyrim - Textures8.bsa
+Skyrim - Voices_ru0.bsa
 Skyrim - Voices_pl0.bsa
 skyrim - voices_ja0.bsa
 Skyrim - Voices_it0.bsa
 Skyrim - Voices_fr0.bsa
 Skyrim - Voices_es0.bsa
 Skyrim - Voices_de0.bsa
-Skyrim - Voices_ru0.bsa
 ccQDRSSE001-SurvivalMode.bsa
 ccBGSSSE037-Curios.bsa
 ccBGSSSE025-AdvDSGS.bsa
@@ -68,8 +68,8 @@ Stormcrown.bsa
 BladeAndBlunt.bsa
 Parry.bsa
 MysticismMagic.bsa
-LostGrimoire - Textures.bsa
 LostGrimoire.bsa
+LostGrimoire - Textures.bsa
 Journeyman.bsa
 Starfrost.bsa
 AlchemyAdjustments.bsa
@@ -78,8 +78,8 @@ Next-Gen Decapitations.bsa
 DF - Official Creature Pack.bsa
 DF - Official Humanoid Pack.bsa
 Dismembering Framework.bsa
-Summermyst - Enchantments of Skyrim.bsa
 Summermyst - Enchantments of Skyrim - Textures.bsa
+Summermyst - Enchantments of Skyrim.bsa
 Hothtrooper44_ArmorCompilation.bsa
 Hothtrooper44_Armor_Ecksstra.bsa
 Lore Weapon Expansion.bsa
@@ -89,8 +89,8 @@ ZIA_Complete Pack.bsa
 ZIA_Complete Pack - Textures.bsa
 ArteFake.bsa
 Prvti_AshenArmory.bsa
-JKs Skyrim - Textures.bsa
 JKs Skyrim.bsa
+JKs Skyrim - Textures.bsa
 JK's Haelga's Bunkhouse.bsa
 JK's Understone Keep.bsa
 JK's The Winking Skeever.bsa
@@ -101,16 +101,16 @@ JK's Septimus Signus's Outpost.bsa
 JK's Radiant Raiment.bsa
 JK's Palace of the Kings.bsa
 JK's Nightgate Inn.bsa
-JK's New Gnisis Cornerclub - Textures.bsa
 JK's New Gnisis Cornerclub.bsa
+JK's New Gnisis Cornerclub - Textures.bsa
 JK's Dragonsreach.bsa
 JK's Blue Palace.bsa
 JK's Tel Mithryn.bsa
 JK's Castle Dour.bsa
-JK's The Bards College - Textures.bsa
 JK's The Bards College.bsa
-JK's College of Winterhold - Textures.bsa
+JK's The Bards College - Textures.bsa
 JK's College of Winterhold.bsa
+JK's College of Winterhold - Textures.bsa
 JK's Sky Haven Temple.bsa
 JK's High Hrothgar.bsa
 JK's Castle Volkihar.bsa
@@ -127,10 +127,12 @@ Riften Docks Overhaul.bsa
 Raven Rock.bsa
 SolstheimLighthouse.bsa
 HoldBorderBanners.bsa
-BSAssets - Textures.bsa
 BSAssets.bsa
+BSAssets - Textures.bsa
 BSHeartland - Textures.bsa
 BSHeartland.bsa
 Alternate Start - Bruma.bsa
+Sjolthryn.bsa
+Sjolthryn - Textures.bsa
 Missives - Boards Redone.bsa
 Missives - Boards Redo - Solstheim.bsa

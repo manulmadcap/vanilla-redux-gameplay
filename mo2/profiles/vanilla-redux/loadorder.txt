@@ -15,6 +15,7 @@ FrokiDialogueFix.esl
 VendorGoldScaling.esl
 BSAssets.esm
 JK's College of Winterhold.esp
+Sjolthryn.esm
 JK's Blue Palace.esp
 OCF.esp
 BSHeartland.esm
@@ -25,10 +26,12 @@ JKs The Drunken Huntsman.esp
 TrueHUD.esl
 LexiconSKSE.esl
 Dismembering Framework.esm
+Sjolthryn - RR Guard weapons.esl
+Sjolthryn - BS Integration.esl
 DynDOLOD.esm
+Circlets and Masks with all Robes and Hoods.esp
 SkyUI_SE.esp
 Hearthfires Houses Building Fix.esp
-Circlets and Masks with all Robes and Hoods.esp
 I4IconAddon.esp
 SMIM-SE-Merged-All.esp
 SurvivalModeImproved.esp
@@ -93,7 +96,6 @@ CivilWarQuestlineFixedAF.esp
 Stormcrown.esp
 JKs Sky Haven Temple - JKs Skyrim Patch.esp
 Reinforced Civil War Camps.esp
-MysticismMagic.esp - USSEP Patch.esp
 BladeAndBlunt.esp
 Immersive Weapons.esp
 PrvtI_HeavyArmory.esp
@@ -101,13 +103,14 @@ JK's New Gnisis Cornerclub.esp
 JK's The Pawned Prawn.esp
 JK's Radiant Raiment.esp
 JK's Riverwood Trader.esp
+ZIA_Complete Pack.esp
 Cultured Orc Furniture.esp
 Riften Docks Overhaul.esp
 Cloaks.esp
+MysticismMagic.esp - USSEP Patch.esp
 Unique Uniques.esp
 Unique Uniques.esp - USSEP Patch.esp
 Unique Uniques.esp - Immersive Weapons Patch.esp
-ZIA_Complete Pack.esp
 BetterQuestObjectives.esp
 ArteFake.esp
 JK's White Phial.esp
@@ -269,6 +272,7 @@ StalhrimSourceFix.esp
 dD-No Spinning Death Animation.esp
 Missives - Solstheim.esp
 MannequinKeywordFix.esp
+Sjolthryn - USSEP Patch.esp
 Missives - Boards Redo - Solstheim.esp
 DLC2EmberPositioner.esp
 MissingMercerWorkaround.esp
@@ -681,6 +685,15 @@ DAK - Ownership Prompt Patch.esp
 b612.esp
 HotkeyReminder.esp
 SkyInteract.esp
+AllThievesGuildJobsConcurrently.esp
+AllThievesGuildJobsConcurrently.esp - USSEP Patch.esp
+JK's Sinderion's Field Laboratory_SFTweaks.esp
+Trespass.esp
+Sjolthryn.esm - Tel Mithryn.esp Patch.esp
+Sjolthryn.esp - JK's Tel Mithryn - Better Tel Mithryn Patch.esp Patch.esp
+Sjolthryn.esm - Landscape Fixes For Grass Mods.esp Patch.esp
+Sjolthryn - RR Guard weapons.esl - USSEP Patch.esp
+Sjolthryn.esm - Custom USSEP Patch.esp
 Aetherius.esp
 AetheriusNPCSpellAbsorb.esp
 ApprenticeAetherius.esp

@@ -1,5 +1,59 @@
 # Modlist Changelog
 
+## Version 1.1.3
+
+### Updating and Breaking Changes
+
+- Enter a building and ensure that you are not in combat. Then save the game and exit.
+
+### Summary
+
+- **Added:** 17 mods
+- **Removed:** 0 mods
+- **Updated:** 13 mods
+
+### Added Mods
+
+- [custom] - All Thieves Guild Jobs Concurrently - USSEP Patch
+- [custom] - Jumping Attack - First Person Block Release
+- [custom] - Notification Filter - Settings
+- [custom] - Sjolthryn - JK's Tel Mithryn - Better Tel Mithryn Patch
+- [custom] - Sjolthryn - Landscape Fixes For Grass Mods Patch
+- [custom] - Sjolthryn - Redoran Guard Weapons - USSEP Patch
+- [custom] - Sjolthryn - Tel Mithryn Patch
+- [custom] - Sjolthryn - USSEP Patch
+- [skse] - Considerate Followers - Followers are Silent During Dialogue
+- [skse] - Notification Filter - Remove unwanted notifications
+- [skse] - Rim Lighting Removed
+- [skse] - Sprint Stuttering Fix
+- All Thieves Guild Jobs Concurrently
+- Less Tedious Thieves Guild - NG
+- Sjolthryn
+- Steelfeathers' Assorted Patches and Tweaks - JK's Sinderion Field Laboratory
+- Trespass - Trespassing in Military Forts
+
+### Removed Mods
+
+No mods removed.
+
+### Updated Mods
+
+- [cs] - ACMOS Road Generator - Generated Roads: 12/5/2026 → 12/10/2026
+- [cs] - DynDOLOD 3 - Generated Object LOD: 12/5/2026 → 12/10/2026
+- [cs] - No Grass in Objects - Generated Grass Cache: 12/5/2026 → 12/10/2026
+- [cs] - TexGen - Generated LOD Textures: 12/5/2026 → 12/10/2026
+- [cs] - xLODGen - Generated Terrain LODs: 12/5/2026 → 12/10/2026
+- [custom] - ACMOS Road Generator - Generated Roads: 12/5/2026 → 12/10/2026
+- [custom] - DynDOLOD 3 - Generated Object LOD: 12/5/2026 → 12/11/2026
+- [custom] - Modlist Startup Helper Utility - Disable Combo-Key Patch: 12/9/2026 → 12/10/2026
+- [custom] - No Grass in Objects - Generated Grass Cache: 12/5/2026 → 12/10/2026
+- [custom] - TexGen - Generated LOD Textures: 12/5/2026 → 12/10/2026
+- [custom] - xLODGen - Generated Terrain LODs: 12/5/2026 → 12/10/2026
+- [skse] - Dino's Easy Quest Fix: 1.0.1 → 1.1
+- [skse] - Media Keys Fix SKSE: 1.0.1 → 1.0.2
+
+---
+
 ## Version 1.1.2
 
 ### Updating and Breaking Changes
