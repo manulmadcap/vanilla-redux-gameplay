@@ -3,7 +3,7 @@
   "Source": "G:\\skyrim-anniversary-edition\\wabbajack-uncompiled\\vanilla-redux-gameplay",
   "Downloads": "G:\\skyrim-anniversary-edition\\wabbajack-uncompiled\\vanilla-redux-gameplay\\downloads",
   "Game": "SkyrimSpecialEdition",
-  "OutputFile": "G:\\skyrim-anniversary-edition\\wabbajack-compiled\\vanilla-redux-gameplay\\1.1.2\\Vanilla Redux - Gameplay.wabbajack",
+  "OutputFile": "G:\\skyrim-anniversary-edition\\wabbajack-compiled\\vanilla-redux-gameplay\\1.1.3\\Vanilla Redux - Gameplay.wabbajack",
   "ModListImage": "G:\\skyrim-anniversary-edition\\wabbajack-compiled\\vanilla-redux-gameplay\\git\\docs\\images\\vanilla-redux-gameplay-thumbnail.jpg",
   "UseGamePaths": false,
   "UseTextureRecompression": false,
@@ -15,7 +15,7 @@
   "ModListReadme": "https://github.com/manulmadcap/vanilla-redux-gameplay/blob/main/README.md",
   "ModListWebsite": "https://github.com/manulmadcap/vanilla-redux-gameplay",
   "ModListCommunity": "https://discord.gg/D9EbH5rnY",
-  "ModlistVersion": "1.1.2",
+  "ModlistVersion": "1.1.3",
   "PublishUpdate": false,
   "MachineUrl": "VanillaRedux/VanillaReduxGameplay",
   "AutoGenerateReport": true,
@@ -500,7 +500,15 @@
     "mods\\[custom] - Modlist Startup Helper Utility - Disable Combo-Key Patch",
     "mods\\[custom] - powerofthree\u0027s Tweaks - Settings",
     "mods\\[custom] - Royal Armory - No Quest Patch",
-    "mods\\[custom] - SKSE Menu Framework - Settings"
+    "mods\\[custom] - SKSE Menu Framework - Settings",
+    "mods\\[custom] - All Thieves Guild Jobs Concurrently - USSEP Patch",
+    "mods\\[custom] - Jumping Attack - First Person Block Release",
+    "mods\\[custom] - Notification Filter - Settings",
+    "mods\\[custom] - Sjolthryn - JK\u0027s Tel Mithryn - Better Tel Mithryn Patch",
+    "mods\\[custom] - Sjolthryn - Landscape Fixes For Grass Mods Patch",
+    "mods\\[custom] - Sjolthryn - Redoran Guard Weapons - USSEP Patch",
+    "mods\\[custom] - Sjolthryn - Tel Mithryn Patch",
+    "mods\\[custom] - Sjolthryn - USSEP Patch"
   ],
   "Include": [
     "mods\\[custom] - Terrain LOD - Single Color Flat Noise\\textures\\terrain\\noise.dds",
@@ -554,6 +562,6 @@
     "utilities\\loot\\_userdata_do_not_delete\\LOOTDebugLog.txt"
   ],
   "AlwaysEnabled": [],
-  "Version": "1.1.2",
+  "Version": "1.1.3",
   "Description": null
 }

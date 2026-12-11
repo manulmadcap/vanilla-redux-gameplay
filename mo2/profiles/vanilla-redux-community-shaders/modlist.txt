@@ -8,11 +8,13 @@
 +[cs] - DynDOLOD 3 - Modgroups
 +[cs] - DynDOLOD 3 - Generated Object LOD
 +[cs] - TexGen - Generated LOD Textures
++[cs] - No Grass in Objects - Generated Grass Cache
 +[cs] - ACMOS Road Generator - Generated Roads
 +[cs] - xLODGen - Generated Terrain LODs
 -[custom] - DynDOLOD 3 - Modgroups
 -[custom] - DynDOLOD 3 - Generated Object LOD
 -[custom] - TexGen - Generated LOD Textures
+-[custom] - No Grass in Objects - Generated Grass Cache
 -[custom] - ACMOS Road Generator - Generated Roads
 -[custom] - xLODGen - Generated Terrain LODs
 +[skse] - CoMAP - Common Marker Addon Project
@@ -58,6 +60,7 @@
 +[custom] - Sjolthryn - Landscape Fixes For Grass Mods Patch
 +[custom] - Sjolthryn - JK's Tel Mithryn - Better Tel Mithryn Patch
 +[custom] - Sjolthryn - Tel Mithryn Patch
++[custom] - Sjolthryn - USSEP Patch
 +[custom] - Sjolthryn - Redoran Guard Weapons - USSEP Patch
 +Sjolthryn
 +Alternate Start Options for Beyond Skyrim - Bruma SE
@@ -590,8 +593,6 @@
 +[utilities] - xEdit - Worldspaces with Grass SSEEdit Script
 +[skse] - Grass Cache Helper NG
 +Faster NGIO Grass Cache
-+[cs] - No Grass in Objects - Generated Grass Cache
--[custom] - No Grass in Objects - Generated Grass Cache
 +[cs] - No Grass In Objects - Settings
 -[custom] - No Grass In Objects - Settings
 +[skse] - No Grass In Objects

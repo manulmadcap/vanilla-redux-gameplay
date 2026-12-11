@@ -32,9 +32,9 @@ Dismembering Framework.esm
 Sjolthryn - RR Guard weapons.esl
 Sjolthryn - BS Integration.esl
 DynDOLOD.esm
+Particle Patch.esp
 SkyUI_SE.esp
 Circlets and Masks with all Robes and Hoods.esp
-Particle Patch.esp
 Hearthfires Houses Building Fix.esp
 I4IconAddon.esp
 SMIM-SE-Merged-All.esp
@@ -709,6 +709,7 @@ Sjolthryn - RR Guard weapons.esl - USSEP Patch.esp
 Sjolthryn.esm - Tel Mithryn.esp Patch.esp
 Sjolthryn.esp - JK's Tel Mithryn - Better Tel Mithryn Patch.esp Patch.esp
 Sjolthryn.esm - Landscape Fixes For Grass Mods.esp Patch.esp
+Sjolthryn.esm - Custom USSEP Patch.esp
 Aetherius.esp
 AetheriusNPCSpellAbsorb.esp
 ApprenticeAetherius.esp
