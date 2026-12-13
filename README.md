@@ -50,7 +50,7 @@ Wabbajack modlist installer by *ManulMadcap*
 The **Vanilla Redux - Gameplay** modlist includes a variety of mods that improve upon the vanilla Skyrim gameplay while staying true to its roots and vision.
 
 - Dozens of stability improvement mods and crash fixes.
-- Hundreds of new weapons, armors, and spells that fit seemlessly into the world.
+- Hundreds of new weapons, armors, and spells that fit seamlessly into the world.
 - Several of Simonrim's gameplay overhaul mods.
 - More intuitive and realistic sneak mechanics.
 - Improved and less restrictive movement, including dodging.
