@@ -345,7 +345,7 @@ No support is officially provided for users who added, modified, or removed mods
 
 * This work is licensed under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License][cc-by-nc-sa].
 * ManulMadcap - Author/main developer of the **Vanilla Redux**.
-* Al/Styyx Setup of Skyrim ASSOS - Thanks for their `README.md` template.
+* Al/Styyx Setup of Skyrim ASSOS - Thanks for their `README.md` template found [here](https://github.com/The-Animonculory/ASSOS/blob/master/Docs/ReadmeTemplate.md).
 
 <!--
 modlist_metadata:
